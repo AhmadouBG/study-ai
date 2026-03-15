@@ -5,7 +5,7 @@
 #   - Valider le fichier
 #   - Redimensionner si trop grand
 #   - Améliorer le contraste pour les notes manuscrites
-#   - Encoder en base64 pour l'API Ollama
+#   - Encoder en base64 pour qwen2.5vl de Ollama
 
 import base64
 import io

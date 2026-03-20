@@ -5,14 +5,14 @@
 
 import io
 import json
-from unittest.mock import AsyncMock, MagicMock, patch
+from unittest.mock import AsyncMock, patch
 
 import pytest
 from fastapi.testclient import TestClient
 from PIL import Image
 
 from api.app import create_app
-from shared.models import JobStatus, StudyCard, KnowledgeStructure
+from shared.models import StudyCard, KnowledgeStructure
 
 # ---------------------------------------------------------------------------
 # Fixtures

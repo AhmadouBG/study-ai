@@ -77,15 +77,17 @@ async def clean_semantic_async(raw_text: str) -> CleaningResult:
 
 
 def needs_semantic(text: str) -> bool:
-    """Heuristique — vaut-il la peine d'appeler le LLM pour nettoyer ?"""
+    """Heuristique — vaut-il la peine d'appeler le LLM pour nettoyer ? true used LLM for cleaning, false used deterministic cleaning only."""
     if not text or len(text) < 20:
         return False
     words = text.split()
     if not words:
         return False
+    #too many short words or non-ASCII chars → nettoyage sémantique recommandé
     short_ratio = sum(1 for w in words if len(w) < 2) / len(words)
-    bad_chars   = sum(1 for c in text
+    # wierd chars ratio (non-ASCII, excluding common accented chars) → nettoyage sémantique recommandé
+    bad_chars = sum(1 for c in text
                       if ord(c) > 127
                       and c not in "àâäéèêëîïôùûüçœæÀÂÄÉÈÊËÎÏÔÙÛÜÇŒÆ°²³")
-    bad_ratio   = bad_chars / len(text)
+    bad_ratio = bad_chars / len(text)
     return short_ratio > 0.25 or bad_ratio > 0.05

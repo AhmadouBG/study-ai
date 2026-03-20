@@ -62,7 +62,7 @@ class StudyCard:
         return self.knowledge.note_type
 
     def to_dict(self) -> dict:
-        """Sérialisation complète pour MongoDB ou réponse JSON."""
+        """Sérialisation complète pour MongoDB ou réponse JSON, convert object to json"""
         return {
             "title":       self.title,
             "note_type":   self.note_type,
@@ -104,7 +104,7 @@ class JobStatus(str, Enum):
     DONE    = "done"
     ERROR   = "error"
 
-
+# REDIS A AJOUTER PLUTARD POUR STOCKER LES JOBS EN COURS, AVEC LEUR ID, STATUS, RESULTAT, ETC.
 @dataclass
 class Job:
     id:         str

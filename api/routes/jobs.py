@@ -54,6 +54,7 @@ async def stream(job_id: str):
 async def _sse_generator(job_id: str) -> AsyncGenerator[str, None]:
     last_pct = -1
     while True:
+        # On récupère le job à chaque itération pour avoir les mises à jour en temps réel
         job = deps.get_job(job_id)
         if not job:
             break
@@ -69,9 +70,9 @@ async def _sse_generator(job_id: str) -> AsyncGenerator[str, None]:
         await asyncio.sleep(0.5)
 
 
-# ---------------------------------------------------------------------------
-# Polling alternatif — pour clients sans support SSE
-# ---------------------------------------------------------------------------
+# -------------------------------------------------------------------------------------------
+# Polling alternatif — pour clients sans support SSE.PUll Updates manually instead of live stream.
+# -------------------------------------------------------------------------------------------
 
 @router.get(
     "/result/{job_id}",

@@ -47,6 +47,7 @@ def warmup(model: str) -> None:
         "model": model, "prompt": "ok", "stream": True,
         "keep_alive": "-1", "options": {"num_predict": 1, "temperature": 0},
     }
+    #👉 Keep alive model in memory indefinitely
     deadline = time.time() + WARMUP_TIMEOUT
     while time.time() < deadline:
         try:
@@ -64,7 +65,7 @@ def warmup(model: str) -> None:
         time.sleep(3)
     raise RuntimeError(f"'{model}' n'a pas répondu en {WARMUP_TIMEOUT}s")
 
-
+# Useful for: debugging, UI dropdowns returning list of available models, etc.
 def list_models() -> list[str]:
     try:
         r = requests.get(f"{OLLAMA_URL}/api/tags", timeout=10)
@@ -95,8 +96,10 @@ async def generate_async(
 ) -> str:
     payload = _build_payload(model, prompt, image_b64, temperature, max_tokens)
     async with httpx.AsyncClient(timeout=_async_timeout) as client:
+        #👉 Non-blocking HTTP client
         try:
             r = await client.post(f"{OLLAMA_URL}/api/generate", json=payload)
+            #don’t block the server
             r.raise_for_status()
             return r.json().get("response", "").strip()
         except httpx.TimeoutException:

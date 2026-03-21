@@ -25,21 +25,19 @@ page = render_header()
 
 # ── Router : affiche le contenu selon session_state["page"] ──────────
 if page == "accueil":
-    from app.pages.home import render as render_accueil
-    render_accueil()
+    from app.pages.home import render as render_home
+    render_home()
 
 elif page == "quiz":
-    result = st.session_state.get("current_result")
-    if result:
-        st.write(f"### Quiz : {result.get('title', 'Titre inconnu')}")
-        # render_quiz(result.get("quiz", []))
-    else:
-        st.markdown("""
-<div style="text-align:center;padding:80px 0;font-family:Inter,sans-serif">
-    <div style="font-size:48px;margin-bottom:16px">📝</div>
-    <h2 style="color:#111827;font-size:22px;font-weight:700;margin-bottom:8px">Aucun quiz disponible</h2>
-    <p style="color:#6b7280">Analysez d'abord une photo de cours.</p>
-</div>""", unsafe_allow_html=True)
+    from app.pages.quiz import render as render_quiz
+    render_quiz()    
+#     else:
+#         st.markdown("""
+# <div style="text-align:center;padding:80px 0;font-family:Inter,sans-serif">
+#     <div style="font-size:48px;margin-bottom:16px">📝</div>
+#     <h2 style="color:#111827;font-size:22px;font-weight:700;margin-bottom:8px">Aucun quiz disponible</h2>
+#     <p style="color:#6b7280">Analysez d'abord une photo de cours.</p>
+# </div>""", unsafe_allow_html=True)
 
 elif page == "stats":
     st.markdown("""

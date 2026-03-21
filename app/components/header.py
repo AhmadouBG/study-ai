@@ -5,7 +5,7 @@
 import streamlit as st
 
 PAGES = [
-    ("accueil",  "Accueil"),
+    ("home",  "Home"),
     ("quiz",     "Quiz"),
     ("analyser", "Analyser"),
     ("stats",    "Stats"),
@@ -147,7 +147,7 @@ def render() -> str:
     - Aucune balise <a>, aucune navigation URL, aucun nouvel onglet.
     """
     if "page" not in st.session_state:
-        st.session_state["page"] = "accueil"
+        st.session_state["page"] = "home"
     current = st.session_state["page"]
 
     # CSS dynamique (onglet actif calculé côté serveur)

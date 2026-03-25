@@ -32,6 +32,7 @@ def generate(
             json    = payload,
             timeout = (TIMEOUT_CONNECT, TIMEOUT_READ),
         )
+       
         r.raise_for_status()
         return r.json().get("response", "").strip()
     except requests.Timeout:
@@ -45,7 +46,7 @@ def warmup(model: str) -> None:
     print(f"   ⏳ Chargement de '{model}'…")
     payload = {
         "model": model, "prompt": "ok", "stream": True,
-        "keep_alive": "-1", "options": {"num_predict": 1, "temperature": 0},
+        "keep_alive": -1, "options": {"num_predict": 1, "temperature": 0},
     }
     #👉 Keep alive model in memory indefinitely
     deadline = time.time() + WARMUP_TIMEOUT
@@ -92,13 +93,16 @@ async def generate_async(
     prompt:      str,
     image_b64:   Optional[str] = None,
     temperature: float         = 0.2,
-    max_tokens:  int           = 1024,
+    max_tokens:  int           = 512,
 ) -> str:
     payload = _build_payload(model, prompt, image_b64, temperature, max_tokens)
     async with httpx.AsyncClient(timeout=_async_timeout) as client:
         #👉 Non-blocking HTTP client
         try:
             r = await client.post(f"{OLLAMA_URL}/api/generate", json=payload)
+            if r.status_code==400:
+            # C'est ici que vous verrez le vrai message (ex: "model does not support images")
+                print(f"----DÉTAIL ERREUR OLLAMA----: {r.text}") 
             #don’t block the server
             r.raise_for_status()
             return r.json().get("response", "").strip()
@@ -112,7 +116,7 @@ async def warmup_async(model: str) -> bool:
     """Charge le modèle en RAM (async). Utilisé au démarrage FastAPI."""
     payload = {
         "model": model, "prompt": "ok", "stream": False,
-        "keep_alive": "-1", "options": {"num_predict": 1, "temperature": 0},
+        "keep_alive": -1, "options": {"num_predict": 1, "temperature": 0},
     }
     try:
         async with httpx.AsyncClient(
@@ -138,7 +142,7 @@ def _build_payload(
         "model":      model,
         "prompt":     prompt,
         "stream":     False,
-        "keep_alive": "-1",
+        "keep_alive": -1,
         "options": {
             "temperature": temperature,
             "num_predict": max_tokens,

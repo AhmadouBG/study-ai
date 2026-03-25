@@ -9,7 +9,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from shared.config import OCR_MODEL, LLM_MODEL
 from shared.ollama_client import warmup_async
-from api.routes import generate, jobs
+from api.routes import generate, jobs, stats
 
 
 def create_app() -> FastAPI:
@@ -30,7 +30,8 @@ def create_app() -> FastAPI:
 
     app.include_router(generate.router)
     app.include_router(jobs.router)
-
+    app.include_router(stats.router)
+    
     @app.on_event("startup")
     async def _startup():
         """Warm-up des deux modèles au démarrage du serveur."""

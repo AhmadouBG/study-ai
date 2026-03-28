@@ -7,7 +7,7 @@ from fastapi import APIRouter, File, Form, HTTPException, UploadFile
 from typing import Optional
 
 from shared import cache as cache_module
-from shared.config import OCR_MODEL, LLM_MODEL
+from shared.config import LLM_MODEL
 from api import deps
 from api.schemas import JobResponse
 from core.pipeline import run_async
@@ -29,7 +29,7 @@ ALLOWED_CONTENT_TYPES = {"image/jpeg", "image/png", "image/webp", "image/bmp"}
 )
 async def generate(
     image:     UploadFile        = File(...),
-    n_cards:   int               = Form(10),
+    #n_cards:   int               = Form(10),
     n_quiz:    int               = Form(5),
     note_type: Optional[str]     = Form(None),
 ):
@@ -67,7 +67,7 @@ async def generate(
 
     # ── Lancement du pipeline en arrière-plan ─────────────────────────
     asyncio.create_task(
-        _run_and_store(job.id, img_bytes, cache_key, n_cards, n_quiz, note_type)
+        _run_and_store(job.id, img_bytes, cache_key, n_quiz, note_type)
     )
 
     return JobResponse(job_id=job.id, status="pending")
@@ -81,7 +81,7 @@ async def _run_and_store(
     job_id:    str,
     img_bytes: bytes,
     cache_key: str,
-    n_cards:   int,
+    #n_cards:   int,
     n_quiz:    int,
     note_type: Optional[str],
 ) -> None:
@@ -99,7 +99,7 @@ async def _run_and_store(
 
         card = await run_async(
             image_bytes    = img_bytes,
-            n_cards        = n_cards,
+            #n_cards        = n_cards,
             n_quiz         = n_quiz,
             note_type      = note_type,
             on_progress    = on_progress,

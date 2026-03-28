@@ -68,7 +68,7 @@ async def clean_semantic_async(raw_text: str) -> CleaningResult:
         model       = LLM_MODEL,
         prompt      = SEMANTIC_PROMPT.format(text=base.text),
         temperature = 0.1,
-        max_tokens  = 2048,
+        max_tokens  = 1048,
     )
     return CleaningResult(
         text        = corrected,

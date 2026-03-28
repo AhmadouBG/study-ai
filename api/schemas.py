@@ -9,7 +9,7 @@ from pydantic import BaseModel, Field
 
 class GenerateRequest(BaseModel):
     """Paramètres du formulaire multipart POST /generate."""
-    n_cards:   int           = Field(10,  ge=1,  le=30,  description="Nombre de flashcards")
+    #n_cards:   int           = Field(10,  ge=1,  le=30,  description="Nombre de flashcards")
     n_quiz:    int           = Field(5,   ge=1,  le=20,  description="Nombre de questions")
     note_type: Optional[str] = Field(None, description="science|math|history|language|law|generic")
 

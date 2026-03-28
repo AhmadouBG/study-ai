@@ -93,14 +93,14 @@ async def generate_async(
     prompt:      str,
     image_b64:   Optional[str] = None,
     temperature: float         = 0.2,
-    max_tokens:  int           = 512,
+    max_tokens:  int           = 1024,
 ) -> str:
     payload = _build_payload(model, prompt, image_b64, temperature, max_tokens)
     async with httpx.AsyncClient(timeout=_async_timeout) as client:
         #👉 Non-blocking HTTP client
         try:
             r = await client.post(f"{OLLAMA_URL}/api/generate", json=payload)
-            if r.status_code==400:
+            if r.status_code==404:
             # C'est ici que vous verrez le vrai message (ex: "model does not support images")
                 print(f"----DÉTAIL ERREUR OLLAMA----: {r.text}") 
             #don’t block the server

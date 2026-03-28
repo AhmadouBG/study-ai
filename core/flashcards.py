@@ -96,5 +96,5 @@ def generate(knowledge: KnowledgeStructure, n: int = 10) -> list[Flashcard]:
 # Async
 async def generate_async(knowledge: KnowledgeStructure, n: int = 10) -> list[Flashcard]:
     raw = await ollama.generate_async(LLM_MODEL, _build_prompt(knowledge, n),
-                                      temperature=0.3, max_tokens=2048)
+                                      temperature=0.3, max_tokens=1048)
     return _parse_cards(raw)

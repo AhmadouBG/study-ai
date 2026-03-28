@@ -13,7 +13,7 @@ from typing import Callable, Optional
 
 from shared.models import StudyCard
 import shared.ollama_client as ollama
-from shared.config import OCR_MODEL, LLM_MODEL
+from shared.config import LLM_MODEL, OCR_MODEL
 
 from core import preprocessing, ocr, cleaning, structuring, flashcards, quiz
 
@@ -122,8 +122,9 @@ async def run_async(
     progress("generating", 65, "Génération flashcards + quiz en parallèle…")
     cards, questions = await asyncio.gather(
         flashcards.generate_async(knowledge, n_cards),
-        quiz.generate_async(knowledge, n_quiz),
+        quiz.generate_async(knowledge, n_quiz)
     )
+    
 
     progress("done", 100, "Terminé")
 

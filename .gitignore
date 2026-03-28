@@ -2,3 +2,5 @@ venv-llm
 __pycache__/
 
 readme.md
+image/
+.env

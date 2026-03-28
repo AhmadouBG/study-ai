@@ -17,7 +17,7 @@ from enum import Enum
 class EventType(str, Enum):
     CARD_CREATED       = "card_created"
     QUIZ_ANSWERED      = "quiz_answered"
-    FLASHCARD_REVIEWED = "flashcard_reviewed"
+    #FLASHCARD_REVIEWED = "flashcard_reviewed"
 
 
 # ---------------------------------------------------------------------------

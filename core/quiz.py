@@ -110,12 +110,12 @@ def _parse_questions(raw: str) -> list[QuizQuestion]:
 # Sync
 def generate(knowledge: KnowledgeStructure, n: int = 5) -> list[QuizQuestion]:
     raw = ollama.generate(LLM_MODEL, _build_prompt(knowledge, n),
-                          temperature=0.4, max_tokens=2048)
+                          temperature=0.4, max_tokens=1048)
     return _parse_questions(raw)
 
 
 # Async
 async def generate_async(knowledge: KnowledgeStructure, n: int = 5) -> list[QuizQuestion]:
     raw = await ollama.generate_async(LLM_MODEL, _build_prompt(knowledge, n),
-                                      temperature=0.4, max_tokens=2048)
+                                      temperature=0.4, max_tokens=1048)
     return _parse_questions(raw)

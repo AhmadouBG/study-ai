@@ -7,7 +7,7 @@ from fastapi import APIRouter, File, Form, HTTPException, UploadFile
 from typing import Optional
 
 from shared import cache as cache_module
-from shared.config import LLM_MODEL
+from config.config import LLM_MODEL
 from api import deps
 from api.schemas import JobResponse
 from core.pipeline import run_async

@@ -8,7 +8,7 @@ from pathlib import Path
 
 from PIL import Image, ImageEnhance
 
-from shared.config import MAX_IMAGE_PX
+from config.config import MAX_IMAGE_PX
 
 SUPPORTED = {".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".webp"}
 

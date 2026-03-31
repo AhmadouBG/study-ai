@@ -4,7 +4,7 @@
 import json
 from typing import Optional
 
-from shared.config import LLM_MODEL
+from config.config import LLM_MODEL
 from shared.models import KnowledgeStructure
 import shared.ollama_client as ollama
 
@@ -71,7 +71,7 @@ def structure(text: str, note_type: Optional[str] = None) -> KnowledgeStructure:
         prompt      = _STRUCTURE_PROMPT.format(
                           note_type=NOTE_TYPES.get(note_type, "generic"), text=text),
         temperature = 0.2,
-        max_tokens  = 1024,
+        max_tokens  = 2048,
     ))
     return _to_model(data, note_type)
 
@@ -98,7 +98,7 @@ async def structure_async(text: str, note_type: Optional[str] = None) -> Knowled
         prompt      = _STRUCTURE_PROMPT.format(
                           note_type=NOTE_TYPES.get(note_type, "generic"), text=text),
         temperature = 0.2,
-        max_tokens  = 1024,
+        max_tokens  = 2048,
     ))
     return _to_model(data, note_type)
 
@@ -128,7 +128,15 @@ def _parse(raw: str) -> dict:
     s, e = text.find("{"), text.rfind("}")
     if s == -1 or e == -1:
         raise ValueError(f"Pas de JSON dans la réponse.\nBrut: {raw[:300]}")
+    chunk = text[s:e + 1]
+    # Fast path — well-formed JSON
     try:
-        return json.loads(text[s:e + 1])
-    except json.JSONDecodeError as exc:
-        raise ValueError(f"JSON invalide: {exc}\nBrut: {raw[:300]}")
+        return json.loads(chunk)
+    except json.JSONDecodeError:
+        pass
+    # Fallback — let json_repair fix unescaped quotes, newlines, trailing commas…
+    from json_repair import repair_json
+    repaired = repair_json(chunk, return_objects=True)
+    if isinstance(repaired, dict):
+        return repaired
+    raise ValueError(f"JSON invalide même après réparation.\nBrut: {raw[:300]}")

@@ -3,7 +3,7 @@
 # Utilise motor (driver async) — même pattern que le reste du projet.
 
 import motor.motor_asyncio
-from shared.config import MONGO_URI, MONGO_DB
+from config.config import MONGO_URI, MONGO_DB
 
 _client: motor.motor_asyncio.AsyncIOMotorClient = None
 

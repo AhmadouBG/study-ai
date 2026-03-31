@@ -4,7 +4,7 @@
 import re
 from dataclasses import dataclass
 
-from shared.config import LLM_MODEL
+from config.config import LLM_MODEL
 import shared.ollama_client as ollama
 
 SEMANTIC_PROMPT = """You are a text correction assistant for student notes.

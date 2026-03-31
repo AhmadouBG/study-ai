@@ -7,15 +7,14 @@
 #
 # core/ n'importe JAMAIS api/ — la dépendance va dans un seul sens.
 
-import asyncio
 import time
 from typing import Callable, Optional
 
 from shared.models import StudyCard
 import shared.ollama_client as ollama
-from shared.config import LLM_MODEL, OCR_MODEL
+from config.config import LLM_MODEL, OCR_MODEL
 
-from core import preprocessing, ocr, cleaning, structuring, flashcards, quiz
+from core import preprocessing, ocr, cleaning, structuring, quiz
 
 
 # ---------------------------------------------------------------------------
@@ -24,7 +23,6 @@ from core import preprocessing, ocr, cleaning, structuring, flashcards, quiz
 
 def run(
     image_path:     str,
-    n_cards:        int            = 10,
     n_quiz:         int            = 5,
     note_type:      Optional[str]  = None,
     semantic_clean: bool           = False,
@@ -36,33 +34,28 @@ def run(
     ollama.warmup(OCR_MODEL)
     ollama.warmup(LLM_MODEL)
 
-    print("\n[1/6] 🖼️  Preprocessing…")
+    print("\n[1/5] 🖼️  Preprocessing…")
     processed = preprocessing.from_path(image_path)
     _log(f"{processed.original_size} → {processed.final_size}")
 
-    print("\n[2/6] 👁️  OCR (Qwen2.5-VL)…")
+    print("\n[2/5] 👁️  OCR (Qwen2.5-VL)…")
     ocr_result = ocr.extract(processed.base64_data)
     _log(f"{ocr_result.word_count} mots")
 
-    print("\n[3/6] 🧹 Nettoyage…")
+    print("\n[3/5] 🧹 Nettoyage…")
     clean_result = cleaning.clean(ocr_result.text)
     _log(f"{len(clean_result.corrections)} correction(s)")
 
-    print("\n[4/6] 🧠 Structuration (Llama 3.2)…")
+    print("\n[4/5] 🧠 Structuration (Llama 3.2)…")
     knowledge = structuring.structure(clean_result.text, note_type)
     _log(f"« {knowledge.title} » [{knowledge.note_type}]")
 
-    print(f"\n[5/6] 🃏 Flashcards ({n_cards})…")
-    cards = flashcards.generate(knowledge, n_cards)
-    _log(f"{len(cards)} cartes")
-
-    print(f"\n[6/6] 📝 Quiz ({n_quiz})…")
+    print(f"\n[5/5] 📝 Quiz ({n_quiz})…")
     questions = quiz.generate(knowledge, n_quiz)
     _log(f"{len(questions)} questions")
 
     card = StudyCard(
         knowledge    = knowledge,
-        flashcards   = cards,
         quiz         = questions,
         source_image = processed.original_path,
         elapsed_sec  = round(time.time() - start, 1),
@@ -82,7 +75,6 @@ ProgressCallback = Callable[[str, int, str], None]   # (step, pct, detail)
 
 async def run_async(
     image_bytes:    bytes,
-    n_cards:        int                       = 10,
     n_quiz:         int                       = 5,
     note_type:      Optional[str]             = None,
     semantic_clean: bool                      = False,
@@ -90,7 +82,6 @@ async def run_async(
 ) -> StudyCard:
     """
     Pipeline complet asynchrone.
-    - Flashcards et quiz tournent en parallèle (asyncio.gather).
     - on_progress(step, pct, detail) est appelé à chaque étape
       pour alimenter les SSE côté API.
     """
@@ -118,19 +109,14 @@ async def run_async(
     progress("structuring", 48, f"Structuration [{detected}]…")
     knowledge = await structuring.structure_async(clean_result.text, detected)
 
-    # ── Flashcards + quiz en parallèle ────────────────────────────────
-    progress("generating", 65, "Génération flashcards + quiz en parallèle…")
-    cards, questions = await asyncio.gather(
-        flashcards.generate_async(knowledge, n_cards),
-        quiz.generate_async(knowledge, n_quiz)
-    )
-    
+    # ── Quiz ─────────────────────────────────────────────────────────
+    progress("generating", 65, "Génération du quiz…")
+    questions = await quiz.generate_async(knowledge, n_quiz)
 
     progress("done", 100, "Terminé")
 
     return StudyCard(
         knowledge    = knowledge,
-        flashcards   = cards,
         quiz         = questions,
         source_image = processed.original_path,
         elapsed_sec  = round(time.time() - start, 1),
@@ -146,8 +132,52 @@ def _log(msg: str):
 
 
 def _print_footer(card: StudyCard):
-    print(f"\n{'═'*50}")
+    k = card.knowledge
+    sep = "═" * 55
+
+    print(f"\n{sep}")
     print(f"✅ Pipeline terminé en {card.elapsed_sec}s")
-    print(f"   {card.title} [{card.note_type}]")
-    print(f"   {len(card.flashcards)} flashcards  |  {len(card.quiz)} questions")
-    print(f"{'═'*50}")
+    print(f"{sep}")
+
+    # ── Knowledge structure ───────────────────────────────────────
+    print(f"\n📚 STRUCTURE  —  {k.title}  [{k.note_type}]")
+    print(f"\n  Résumé :\n    {k.summary}")
+
+    if k.key_concepts:
+        print(f"\n  Concepts clés ({len(k.key_concepts)}) :")
+        for c in k.key_concepts:
+            print(f"    • {c}")
+
+    if k.definitions:
+        print(f"\n  Définitions ({len(k.definitions)}) :")
+        for term, defn in k.definitions.items():
+            print(f"    {term} : {defn}")
+
+    if k.formulas:
+        print(f"\n  Formules ({len(k.formulas)}) :")
+        for f in k.formulas:
+            print(f"    ∴ {f}")
+
+    if k.examples:
+        print(f"\n  Exemples ({len(k.examples)}) :")
+        for ex in k.examples:
+            print(f"    → {ex}")
+
+    if k.connections:
+        print(f"\n  Connexions ({len(k.connections)}) :")
+        for cn in k.connections:
+            print(f"    ↔ {cn}")
+
+    # ── Quiz ──────────────────────────────────────────────────────
+    icons = {"easy": "🟢", "medium": "🟡", "hard": "🔴"}
+    print(f"\n{sep}")
+    print(f"📝 QUIZ  —  {len(card.quiz)} question(s)")
+    for i, q in enumerate(card.quiz, 1):
+        diff = icons.get(q.difficulty, "⚪")
+        print(f"\n  [{i}] {diff} {q.question}")
+        for j, choice in enumerate(q.choices):
+            marker = "✓" if j == q.correct_index else " "
+            print(f"       {marker} {chr(65+j)}) {choice}")
+        print(f"       💡 {q.explanation}")
+
+    print(f"\n{sep}")

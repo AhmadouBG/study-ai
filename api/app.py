@@ -39,7 +39,7 @@ def create_app() -> FastAPI:
         print("🔥 Warming up models…")
         
         # Exécution du warm-up des modèles
-        import asyncio
+
         results = await asyncio.gather(
             warmup_async(OCR_MODEL),
             warmup_async(LLM_MODEL)

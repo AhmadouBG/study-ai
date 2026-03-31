@@ -11,13 +11,6 @@ from enum import Enum
 # Domaine ML
 # ---------------------------------------------------------------------------
 
-@dataclass
-class Flashcard:
-    front:    str
-    back:     str
-    category: str = "concept"   # concept | definition | formula | example
-    hint:     str = ""
-
 
 @dataclass
 class QuizQuestion:
@@ -45,7 +38,6 @@ class KnowledgeStructure:
 class StudyCard:
     """Résultat complet du pipeline — ce que l'API retourne au frontend."""
     knowledge:    KnowledgeStructure
-    flashcards:   list[Flashcard]       = field(default_factory=list)
     quiz:         list[QuizQuestion]    = field(default_factory=list)
     source_image: str                   = ""
     elapsed_sec:  float                 = 0.0
@@ -77,11 +69,6 @@ class StudyCard:
                 "examples":     self.knowledge.examples,
                 "connections":  self.knowledge.connections,
             },
-            "flashcards": [
-                {"front": c.front, "back": c.back,
-                 "category": c.category, "hint": c.hint}
-                for c in self.flashcards
-            ],
             "quiz": [
                 {"question":      q.question,
                  "choices":       q.choices,

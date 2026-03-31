@@ -4,27 +4,11 @@
 from dataclasses import dataclass
 from typing import Optional
 
-from shared.config import OCR_MODEL
+from config.config import OCR_MODEL
 import shared.ollama_client as ollama
+from core.prompts import ocr_prompts
 
-PROMPT = """You are an expert OCR assistant for student notes.
-
-Analyze this image and extract ALL content:
-
-TEXT EXTRACTION:
-- Extract every word, number, and symbol exactly as written
-- Preserve the original language (French, English, etc.)
-- Keep original line breaks and paragraph structure
-- Maintain indentation to reflect hierarchy (titles > subtitles > content)
-
-SPECIAL CONTENT:
-- Mathematical / scientific formulas: preserve all symbols (=, ×, ÷, ±, ², ₂, ∫, Δ)
-- Arrows and relationships: represent as → or ←
-- Underlined or circled words: mark as [IMPORTANT: word]
-- Tables: preserve structure using | separators
-- Diagrams or schemas: describe as [SCHEMA: description]
-
-Return ONLY the extracted content. No introduction, no commentary."""
+PROMPT = ocr_prompts 
 
 
 @dataclass
@@ -53,8 +37,8 @@ async def extract_async(image_b64: str, custom_prompt: Optional[str] = None) -> 
         model       = OCR_MODEL,
         prompt      = custom_prompt or PROMPT,
         image_b64   = image_b64,
-        temperature = 0.05,
-        max_tokens  = 1024,
+        temperature = 0.1,
+        max_tokens  = 2048,
     )
     return _build_result(text)
 

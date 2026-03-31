@@ -3,7 +3,7 @@
 
 import json
 
-from shared.config import LLM_MODEL
+from config.config import LLM_MODEL
 from shared.models import QuizQuestion, KnowledgeStructure
 import shared.ollama_client as ollama
 

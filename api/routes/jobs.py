@@ -9,7 +9,7 @@ from fastapi import APIRouter, HTTPException
 from fastapi.responses import StreamingResponse
 from typing import AsyncGenerator
 
-from shared.config import OLLAMA_URL, LLM_MODEL
+from config.config import OLLAMA_URL, LLM_MODEL
 from shared.models import JobStatus
 from api import deps
 from api.schemas import CacheStats, HealthResponse

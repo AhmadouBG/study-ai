@@ -10,7 +10,7 @@ from typing import Optional
 import httpx
 import requests
 
-from shared.config import (
+from config.config import (
     OLLAMA_URL, TIMEOUT_CONNECT, TIMEOUT_READ, WARMUP_TIMEOUT
 )
 

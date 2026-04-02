@@ -1430,3 +1430,109 @@ aiperf.common.exceptions.LifecycleOperationError: LifecycleOperationError(Cancel
 2026-03-31 17:31:13.423 - records_manager - INFO - _finalize_and_process_results completed
 2026-03-31 17:31:14.059 - ExporterManager - INFO - Exporting all records
 2026-03-31 17:31:14.516 - ExporterManager - INFO - Exporting console data
+2026-04-02 18:04:54.915 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-04-02 18:05:04.088 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-04-02 18:05:04.283 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-04-02 18:05:05.049 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-04-02 18:05:05.128 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-04-02 18:05:05.220 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-04-02 18:05:06.527 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-04-02 18:05:06.853 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-04-02 18:05:06.876 - system_controller - INFO - Configuring all services to start profiling
+2026-04-02 18:05:06.905 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-04-02 18:05:06.905 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-04-02 18:05:07.024 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-04-02 18:05:10.443 - system_controller - INFO - Registered Worker (id: 'worker_bebdca57')
+2026-04-02 18:05:10.569 - system_controller - INFO - Registered Record Processor (id: 'record_processor_57e2c833')
+2026-04-02 18:05:11.257 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-04-02 18:05:53.486 - dataset_manager - WARNING - Failed to load tokenizer 'LLaVA-Phi3:latest', but continuing because --use-server-token-count is enabled. Error: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-04-02 18:05:53.490 - dataset_manager - INFO - Tokenizer(s) configured in 46.57 seconds
+2026-04-02 18:05:53.491 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-04-02 18:05:54.392 - CustomDatasetComposer - INFO - Using preferred sampling strategy for single_turn: sequential
+2026-04-02 18:05:54.402 - MemoryMapDatasetBackingStore_37ba126f - INFO - Memory-mapped backing store initialized (streaming to C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_0ed679eb-613d-4abc-9cb8-d8c329dab757\dataset.dat)
+2026-04-02 18:05:54.408 - MemoryMapDatasetBackingStore_37ba126f - INFO - Data file finalized: 0 conversations, 0.00 MB
+2026-04-02 18:05:54.419 - MemoryMapDatasetBackingStore_37ba126f - INFO - Index file created: C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_0ed679eb-613d-4abc-9cb8-d8c329dab757\index.dat
+2026-04-02 18:05:54.422 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_0ed679eb-613d-4abc-9cb8-d8c329dab757/dataset.dat') index_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_0ed679eb-613d-4abc-9cb8-d8c329dab757/index.dat') conversation_count=0 total_size_bytes=0
+2026-04-02 18:05:54.429 - dataset_manager - INFO - sampling strategy: sequential, unique conversations: 0, unique turn count: 0
+2026-04-02 18:05:54.432 - dataset_manager - INFO - Generating inputs.json file at C:\Users\Bamba\Documents\projet-study-ai\artifacts\LLaVA-Phi3_latest-openai-chat-concurrency1\inputs.json
+2026-04-02 18:05:54.434 - timing_manager - ERROR - Failed to handle command profile_configure with hook @on_command 🡒 TimingManager._profile_configure_command: conversation_ids cannot be empty
+2026-04-02 18:05:54.443 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(Failed to perform operation 'Configure Profiling')
+2026-04-02 18:05:54.448 - dataset_manager - INFO - inputs.json file generated in 0.01 seconds
+2026-04-02 18:05:54.448 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(Failed to perform operation 'Configure Profiling')))
+2026-04-02 18:05:54.446 - MemoryMapDatasetClientStore_d56016fe - ERROR - Error running Hook(func=<bound method MemoryMapDatasetClientStore._setup of <MemoryMapDatasetClientStore MemoryMapDatasetClientStore_d56016fe (state=initializing)>>, params=None) hook for MemoryMapDatasetClientStore: MemoryMapSerializationError(Invalid index data: cannot mmap an empty file)
+2026-04-02 18:05:54.454 - MemoryMapDatasetClientStore_a5d17b54 - ERROR - Error running Hook(func=<bound method MemoryMapDatasetClientStore._setup of <MemoryMapDatasetClientStore MemoryMapDatasetClientStore_a5d17b54 (state=initializing)>>, params=None) hook for MemoryMapDatasetClientStore: MemoryMapSerializationError(Invalid index data: cannot mmap an empty file)
+2026-04-02 18:05:54.468 - MemoryMapDatasetClientStore_d56016fe - ERROR - Failed for MemoryMapDatasetClientStore (id=MemoryMapDatasetClientStore_d56016fe): AIPerfMultiError(HookError(MemoryMapDatasetClientStore._setup: MemoryMapSerializationError(Invalid index data: cannot mmap an empty file)))
+2026-04-02 18:05:54.471 - MemoryMapDatasetClientStore_a5d17b54 - ERROR - Failed for MemoryMapDatasetClientStore (id=MemoryMapDatasetClientStore_a5d17b54): AIPerfMultiError(HookError(MemoryMapDatasetClientStore._setup: MemoryMapSerializationError(Invalid index data: cannot mmap an empty file)))
+2026-04-02 18:06:14.533 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-04-02 18:06:24.113 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-04-02 18:06:24.187 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-04-02 18:06:24.392 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-04-02 18:06:24.986 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-04-02 18:06:25.107 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-04-02 18:06:25.455 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-04-02 18:06:25.875 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-04-02 18:06:25.895 - system_controller - INFO - Configuring all services to start profiling
+2026-04-02 18:06:25.911 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-04-02 18:06:25.913 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-04-02 18:06:26.110 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-04-02 18:06:30.505 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-04-02 18:06:31.973 - system_controller - INFO - Registered Worker (id: 'worker_4b2197b6')
+2026-04-02 18:06:32.024 - system_controller - INFO - Registered Record Processor (id: 'record_processor_c52129be')
+2026-04-02 18:06:34.513 - dataset_manager - WARNING - Failed to load tokenizer 'LLaVA-Phi3:latest', but continuing because --use-server-token-count is enabled. Error: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-04-02 18:06:34.517 - dataset_manager - INFO - Tokenizer(s) configured in 8.57 seconds
+2026-04-02 18:06:34.519 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-04-02 18:06:34.797 - CustomDatasetComposer - INFO - Using preferred sampling strategy for single_turn: sequential
+2026-04-02 18:06:34.811 - dataset_manager - ERROR - Failed to handle command profile_configure with hook @on_command 🡒 DatasetManager._profile_configure_command: 1 validation error for SingleTurn
+  Value error, At least one modality must be provided [type=value_error, input_value={'prompt': "Transcris l'i...nte avec prÃ©cision."}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error
+2026-04-02 18:06:34.824 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(Failed to perform operation 'Configure Profiling')
+2026-04-02 18:06:34.830 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(Failed to perform operation 'Configure Profiling')))
+2026-04-02 18:06:50.068 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-04-02 18:06:58.957 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-04-02 18:06:58.975 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-04-02 18:06:59.236 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-04-02 18:06:59.883 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-04-02 18:06:59.916 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-04-02 18:07:00.181 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-04-02 18:07:00.222 - system_controller - INFO - Configuring all services to start profiling
+2026-04-02 18:07:00.266 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-04-02 18:07:00.267 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-04-02 18:07:00.272 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-04-02 18:07:00.384 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-04-02 18:07:00.394 - system_controller - WARNING - Received command response for service we were not expecting: server_metrics_manager. Ignoring.
+2026-04-02 18:07:04.979 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-04-02 18:07:05.911 - system_controller - INFO - Registered Worker (id: 'worker_d2d00544')
+2026-04-02 18:07:06.099 - system_controller - INFO - Registered Record Processor (id: 'record_processor_eac66875')
+2026-04-02 18:07:07.766 - dataset_manager - WARNING - Failed to load tokenizer 'LLaVA-Phi3:latest', but continuing because --use-server-token-count is enabled. Error: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-04-02 18:07:07.771 - dataset_manager - INFO - Tokenizer(s) configured in 7.48 seconds
+2026-04-02 18:07:07.773 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-04-02 18:07:08.009 - CustomDatasetComposer - INFO - Using preferred sampling strategy for single_turn: sequential
+2026-04-02 18:07:08.018 - dataset_manager - ERROR - Failed to handle command profile_configure with hook @on_command 🡒 DatasetManager._profile_configure_command: 1 validation error for SingleTurn
+  Value error, At least one modality must be provided [type=value_error, input_value={'messages': [{'role': 'u...e avec prÃ©cision.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error
+2026-04-02 18:07:08.026 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(Failed to perform operation 'Configure Profiling')
+2026-04-02 18:07:08.031 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(Failed to perform operation 'Configure Profiling')))
+2026-04-02 18:13:32.586 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-04-02 18:13:41.222 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-04-02 18:13:41.373 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-04-02 18:13:41.435 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-04-02 18:13:41.981 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-04-02 18:13:42.008 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-04-02 18:13:42.579 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-04-02 18:13:43.009 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-04-02 18:13:43.012 - system_controller - INFO - Configuring all services to start profiling
+2026-04-02 18:13:43.025 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-04-02 18:13:43.025 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-04-02 18:13:43.079 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-04-02 18:13:47.601 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-04-02 18:13:47.702 - system_controller - INFO - Registered Worker (id: 'worker_699967be')
+2026-04-02 18:13:47.914 - system_controller - INFO - Registered Record Processor (id: 'record_processor_caafddbf')
+2026-04-02 18:13:53.027 - dataset_manager - WARNING - Failed to load tokenizer 'LLaVA-Phi3:latest', but continuing because --use-server-token-count is enabled. Error: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-04-02 18:13:53.031 - dataset_manager - INFO - Tokenizer(s) configured in 10.00 seconds
+2026-04-02 18:13:53.034 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-04-02 18:13:53.422 - CustomDatasetComposer - INFO - Using preferred sampling strategy for single_turn: sequential
+2026-04-02 18:13:53.430 - dataset_manager - ERROR - Failed to handle command profile_configure with hook @on_command 🡒 DatasetManager._profile_configure_command: 1 validation error for SingleTurn
+  Value error, At least one modality must be provided [type=value_error, input_value={'text_input': 'Transcris... image avec precision.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error
+2026-04-02 18:13:53.447 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(Failed to perform operation 'Configure Profiling')
+2026-04-02 18:13:53.460 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(Failed to perform operation 'Configure Profiling')))

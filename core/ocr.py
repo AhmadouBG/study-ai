@@ -19,28 +19,50 @@ class OCRResult:
     has_schemas:  bool
 
 
-def extract(image_b64: str, custom_prompt: Optional[str] = None) -> OCRResult:
-    """Sync — pour CLI et tests."""
-    text = ollama.generate(
-        model       = OCR_MODEL,
-        prompt      = custom_prompt or PROMPT,
-        image_b64   = image_b64,
-        temperature = 0.05,
-        max_tokens  = 1024,
-    )
-    return _build_result(text)
+from typing import Union, List, Optional
+
+def extract(image_source: Union[str, List[str]], custom_prompt: Optional[str] = None) -> OCRResult:
+    """Sync — pour CLI et tests. Supporte une ou plusieurs images."""
+    images = [image_source] if isinstance(image_source, str) else image_source
+    
+    final_texts = []
+    for i, img_b64 in enumerate(images, 1):
+        text = ollama.generate(
+            model       = OCR_MODEL,
+            prompt      = custom_prompt or PROMPT,
+            image_b64   = img_b64,
+            temperature = 0.3,
+            max_tokens  = 2048,
+        )
+        if len(images) > 1:
+            final_texts.append(f"[IMAGE {i}]\n{text}")
+        else:
+            final_texts.append(text)
+            
+    merged_text = "\n\n--- SEPARATEUR ---\n\n".join(final_texts)
+    return _build_result(merged_text)
 
 
-async def extract_async(image_b64: str, custom_prompt: Optional[str] = None) -> OCRResult:
-    """Async — pour FastAPI."""
-    text = await ollama.generate_async(
-        model       = OCR_MODEL,
-        prompt      = custom_prompt or PROMPT,
-        image_b64   = image_b64,
-        temperature = 0.1,
-        max_tokens  = 2048,
-    )
-    return _build_result(text)
+async def extract_async(image_source: Union[str, List[str]], custom_prompt: Optional[str] = None) -> OCRResult:
+    """Async — pour FastAPI. Supporte une ou plusieurs images."""
+    images = [image_source] if isinstance(image_source, str) else image_source
+    
+    final_texts = []
+    for i, img_b64 in enumerate(images, 1):
+        text = await ollama.generate_async(
+            model       = OCR_MODEL,
+            prompt      = custom_prompt or PROMPT,
+            image_b64   = img_b64,
+            temperature = 0.1,
+            max_tokens  = 2048,
+        )
+        if len(images) > 1:
+            final_texts.append(f"[IMAGE {i}]\n{text}")
+        else:
+            final_texts.append(text)
+            
+    merged_text = "\n\n--- SEPARATEUR ---\n\n".join(final_texts)
+    return _build_result(merged_text)
 
 
 def _build_result(text: str) -> OCRResult:

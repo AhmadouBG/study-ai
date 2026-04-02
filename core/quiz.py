@@ -22,48 +22,15 @@ _DIFFICULTY = {
     "hard":   "Test application — multi-step reasoning, connections between concepts.",
 }
 
-_PROMPT = """You are an expert educator creating a quiz for {note_type} notes.
-
-KNOWLEDGE BASE:
-Title: {title} | Summary: {summary}
-Key concepts: {key_concepts}
-Definitions: {definitions}
-Formulas: {formulas}
-Examples: {examples}
-Connections: {connections}
-
-Generate {n} MCQ questions. {focus}
-
-Difficulty: {n_easy} easy, {n_medium} medium, {n_hard} hard.
-
-Rules:
-1. Exactly 4 choices per question
-2. One correct answer, 3 plausible distractors
-3. Vary correct answer position (not always index 0)
-4. Explanation: why correct AND briefly why others are wrong
-
-Reply ONLY with valid JSON, no markdown:
-{{
-  "questions": [
-    {{
-      "question": "...",
-      "choices": ["A", "B", "C", "D"],
-      "correct_index": 0,
-      "explanation": "...",
-      "difficulty": "easy|medium|hard",
-      "category": "concept|definition|formula|application"
-    }}
-  ]
-}}
-
-All text in the SAME language as the source notes."""
-
+from prompts.prompt_manager import PromptManager
 
 def _build_prompt(knowledge: KnowledgeStructure, n: int) -> str:
     n_easy   = max(1, n // 3)
     n_hard   = max(1, n // 4)
     n_medium = n - n_easy - n_hard
-    return _PROMPT.format(
+    
+    return PromptManager.get_prompt(
+        "generate_quiz",
         note_type    = knowledge.note_type,
         title        = knowledge.title,
         summary      = knowledge.summary,
@@ -74,7 +41,9 @@ def _build_prompt(knowledge: KnowledgeStructure, n: int) -> str:
         connections  = "\n".join(f"- {c}" for c in knowledge.connections) or "none",
         n            = n,
         focus        = _FOCUS.get(knowledge.note_type, _FOCUS["generic"]),
-        n_easy       = n_easy, n_medium=n_medium, n_hard=n_hard,
+        n_easy       = n_easy, 
+        n_medium     = n_medium, 
+        n_hard       = n_hard,
     )
 
 

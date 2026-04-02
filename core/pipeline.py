@@ -21,13 +21,15 @@ from core import preprocessing, ocr, cleaning, structuring, quiz
 # Sync — pour CLI / scripts
 # ---------------------------------------------------------------------------
 
+from typing import Callable, Optional, Union, List
+
 def run(
-    image_path:     str,
+    image_source:   Union[str, List[str]],
     n_quiz:         int            = 5,
     note_type:      Optional[str]  = None,
     semantic_clean: bool           = False,
 ) -> StudyCard:
-    """Pipeline complet synchrone. Usage : python main.py photo.jpg"""
+    """Pipeline complet synchrone. Supporte 1 ou 2 images."""
     start = time.time()
 
     print("\n🔥 Chargement des modèles…")
@@ -35,18 +37,23 @@ def run(
     ollama.warmup(LLM_MODEL)
 
     print("\n[1/5] 🖼️  Preprocessing…")
-    processed = preprocessing.from_path(image_path)
-    _log(f"{processed.original_size} → {processed.final_size}")
+    processed_list = preprocessing.from_path(image_source)
+    if isinstance(processed_list, preprocessing.ProcessedImage):
+        processed_list = [processed_list]
+    
+    for p in processed_list:
+        _log(f"{p.original_size} → {p.final_size}")
 
-    print("\n[2/5] 👁️  OCR (Qwen2.5-VL)…")
-    ocr_result = ocr.extract(processed.base64_data)
-    _log(f"{ocr_result.word_count} mots")
+    print(f"\n[2/5] 👁️  OCR ({OCR_MODEL})…")
+    base64_list = [p.base64_data for p in processed_list]
+    ocr_result = ocr.extract(base64_list)
+    _log(f"{ocr_result.text[:100]}... ({ocr_result.word_count} mots)")
 
     print("\n[3/5] 🧹 Nettoyage…")
     clean_result = cleaning.clean(ocr_result.text)
     _log(f"{len(clean_result.corrections)} correction(s)")
 
-    print("\n[4/5] 🧠 Structuration (Llama 3.2)…")
+    print(f"\n[4/5] 🧠 Structuration ({LLM_MODEL})…")
     knowledge = structuring.structure(clean_result.text, note_type)
     _log(f"« {knowledge.title} » [{knowledge.note_type}]")
 
@@ -55,10 +62,10 @@ def run(
     _log(f"{len(questions)} questions")
 
     card = StudyCard(
-        knowledge    = knowledge,
-        quiz         = questions,
-        source_image = processed.original_path,
-        elapsed_sec  = round(time.time() - start, 1),
+        knowledge     = knowledge,
+        quiz          = questions,
+        source_images = [p.original_path for p in processed_list],
+        elapsed_sec   = round(time.time() - start, 1),
     )
     _print_footer(card)
     return card
@@ -67,35 +74,31 @@ def run(
 # ---------------------------------------------------------------------------
 # Async — appelé par api/routes/generate.py
 # ---------------------------------------------------------------------------
-# Le paramètre `on_progress` permet à la route SSE de recevoir les mises à
-# jour d'étape en temps réel, sans que core/ ne connaisse FastAPI.
 
 ProgressCallback = Callable[[str, int, str], None]   # (step, pct, detail)
 
-
 async def run_async(
-    image_bytes:    bytes,
+    image_data:     Union[bytes, List[bytes]],
     n_quiz:         int                       = 5,
     note_type:      Optional[str]             = None,
     semantic_clean: bool                      = False,
     on_progress:    Optional[ProgressCallback] = None,
 ) -> StudyCard:
-    """
-    Pipeline complet asynchrone.
-    - on_progress(step, pct, detail) est appelé à chaque étape
-      pour alimenter les SSE côté API.
-    """
+    """Pipeline complet asynchrone. Supporte 1 ou 2 images."""
     def progress(step: str, pct: int, detail: str = ""):
         if on_progress:
             on_progress(step, pct, detail)
 
     start = time.time()
 
-    progress("preprocessing", 5, "Prétraitement image…")
-    processed = preprocessing.from_bytes(image_bytes)
+    progress("preprocessing", 5, "Prétraitement image(s)…")
+    processed_list = preprocessing.from_bytes(image_data)
+    if isinstance(processed_list, preprocessing.ProcessedImage):
+        processed_list = [processed_list]
 
-    progress("ocr", 15, "Extraction OCR (Qwen2.5-VL)…")
-    ocr_result = await ocr.extract_async(processed.base64_data)
+    progress("ocr", 15, f"Extraction OCR ({OCR_MODEL})…")
+    base64_list = [p.base64_data for p in processed_list]
+    ocr_result = await ocr.extract_async(base64_list)
 
     progress("cleaning", 30, "Nettoyage du texte…")
     if semantic_clean or cleaning.needs_semantic(ocr_result.text):
@@ -116,10 +119,10 @@ async def run_async(
     progress("done", 100, "Terminé")
 
     return StudyCard(
-        knowledge    = knowledge,
-        quiz         = questions,
-        source_image = processed.original_path,
-        elapsed_sec  = round(time.time() - start, 1),
+        knowledge     = knowledge,
+        quiz          = questions,
+        source_images = [p.original_path for p in processed_list],
+        elapsed_sec   = round(time.time() - start, 1),
     )
 
 

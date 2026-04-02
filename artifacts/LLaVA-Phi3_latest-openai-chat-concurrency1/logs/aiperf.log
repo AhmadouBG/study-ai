@@ -1,0 +1,1432 @@
+2026-03-31 11:02:13.370 - proxy_backend_xpub_ca628d7c - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyBackendSocketXPUB proxy_backend_xpub_ca628d7c (state=initializing)>>, params=None) hook for ZMQProxyBackendSocketXPUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmp2l2cme_w\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:02:13.372 - proxy_backend_xpub_ca628d7c - ERROR - Failed for ZMQProxyBackendSocketXPUB (id=proxy_backend_xpub_ca628d7c): ZMQProxyBackendSocketXPUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmp2l2cme_w\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:02:13.376 - proxy_frontend_xsub_ca628d7c - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyFrontendSocketXSUB proxy_frontend_xsub_ca628d7c (state=initializing)>>, params=None) hook for ZMQProxyFrontendSocketXSUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmp2l2cme_w\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:02:13.376 - proxy_frontend_xsub_ca628d7c - ERROR - Failed for ZMQProxyFrontendSocketXSUB (id=proxy_frontend_xsub_ca628d7c): ZMQProxyFrontendSocketXSUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmp2l2cme_w\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:02:13.376 - ZMQ_XPUB_XSUB_Proxy_ed6a6851 - ERROR - Proxy Socket Initialization Failed: [CancelledError(''), CancelledError('')]
+NoneType: None
+2026-03-31 11:02:13.376 - ZMQ_XPUB_XSUB_Proxy_ed6a6851 - ERROR - Proxy Socket Initialization Failed: 
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\zmq\zmq_proxy_base.py", line 177, in _initialize
+    raise LifecycleOperationError(
+aiperf.common.exceptions.LifecycleOperationError
+2026-03-31 11:02:13.376 - ZMQ_XPUB_XSUB_Proxy_ed6a6851 - ERROR - Error running Hook(func=<bound method BaseZMQProxy._initialize of <ZMQ_XPUB_XSUB_Proxy ZMQ_XPUB_XSUB_Proxy_ed6a6851 (state=initializing)>>, params=None) hook for ZMQ_XPUB_XSUB_Proxy: 
+2026-03-31 11:02:13.377 - ZMQ_XPUB_XSUB_Proxy_ed6a6851 - ERROR - Failed for ZMQ_XPUB_XSUB_Proxy (id=ZMQ_XPUB_XSUB_Proxy_ed6a6851): ZMQ_XPUB_XSUB_Proxy._initialize: 
+2026-03-31 11:02:30.080 - proxy_backend_xpub_2a0fcaea - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyBackendSocketXPUB proxy_backend_xpub_2a0fcaea (state=initializing)>>, params=None) hook for ZMQProxyBackendSocketXPUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmp77z_zvrv\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:02:30.081 - proxy_backend_xpub_2a0fcaea - ERROR - Failed for ZMQProxyBackendSocketXPUB (id=proxy_backend_xpub_2a0fcaea): ZMQProxyBackendSocketXPUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmp77z_zvrv\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:02:30.084 - proxy_frontend_xsub_2a0fcaea - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyFrontendSocketXSUB proxy_frontend_xsub_2a0fcaea (state=initializing)>>, params=None) hook for ZMQProxyFrontendSocketXSUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmp77z_zvrv\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:02:30.084 - proxy_frontend_xsub_2a0fcaea - ERROR - Failed for ZMQProxyFrontendSocketXSUB (id=proxy_frontend_xsub_2a0fcaea): ZMQProxyFrontendSocketXSUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmp77z_zvrv\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:02:30.085 - ZMQ_XPUB_XSUB_Proxy_527eab50 - ERROR - Proxy Socket Initialization Failed: [CancelledError(''), CancelledError('')]
+NoneType: None
+2026-03-31 11:02:30.085 - ZMQ_XPUB_XSUB_Proxy_527eab50 - ERROR - Proxy Socket Initialization Failed: 
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\zmq\zmq_proxy_base.py", line 177, in _initialize
+    raise LifecycleOperationError(
+aiperf.common.exceptions.LifecycleOperationError
+2026-03-31 11:02:30.086 - ZMQ_XPUB_XSUB_Proxy_527eab50 - ERROR - Error running Hook(func=<bound method BaseZMQProxy._initialize of <ZMQ_XPUB_XSUB_Proxy ZMQ_XPUB_XSUB_Proxy_527eab50 (state=initializing)>>, params=None) hook for ZMQ_XPUB_XSUB_Proxy: 
+2026-03-31 11:02:30.086 - ZMQ_XPUB_XSUB_Proxy_527eab50 - ERROR - Failed for ZMQ_XPUB_XSUB_Proxy (id=ZMQ_XPUB_XSUB_Proxy_527eab50): ZMQ_XPUB_XSUB_Proxy._initialize: 
+2026-03-31 11:02:48.934 - proxy_backend_xpub_f1e18204 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyBackendSocketXPUB proxy_backend_xpub_f1e18204 (state=initializing)>>, params=None) hook for ZMQProxyBackendSocketXPUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpj4jpnuz2\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:02:48.935 - proxy_backend_xpub_f1e18204 - ERROR - Failed for ZMQProxyBackendSocketXPUB (id=proxy_backend_xpub_f1e18204): ZMQProxyBackendSocketXPUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpj4jpnuz2\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:02:48.938 - proxy_frontend_xsub_f1e18204 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyFrontendSocketXSUB proxy_frontend_xsub_f1e18204 (state=initializing)>>, params=None) hook for ZMQProxyFrontendSocketXSUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpj4jpnuz2\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:02:48.938 - proxy_frontend_xsub_f1e18204 - ERROR - Failed for ZMQProxyFrontendSocketXSUB (id=proxy_frontend_xsub_f1e18204): ZMQProxyFrontendSocketXSUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpj4jpnuz2\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:02:48.939 - ZMQ_XPUB_XSUB_Proxy_c144cac6 - ERROR - Proxy Socket Initialization Failed: [CancelledError(''), CancelledError('')]
+NoneType: None
+2026-03-31 11:02:48.940 - ZMQ_XPUB_XSUB_Proxy_c144cac6 - ERROR - Proxy Socket Initialization Failed: 
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\zmq\zmq_proxy_base.py", line 177, in _initialize
+    raise LifecycleOperationError(
+aiperf.common.exceptions.LifecycleOperationError
+2026-03-31 11:02:48.941 - ZMQ_XPUB_XSUB_Proxy_c144cac6 - ERROR - Error running Hook(func=<bound method BaseZMQProxy._initialize of <ZMQ_XPUB_XSUB_Proxy ZMQ_XPUB_XSUB_Proxy_c144cac6 (state=initializing)>>, params=None) hook for ZMQ_XPUB_XSUB_Proxy: 
+2026-03-31 11:02:48.941 - ZMQ_XPUB_XSUB_Proxy_c144cac6 - ERROR - Failed for ZMQ_XPUB_XSUB_Proxy (id=ZMQ_XPUB_XSUB_Proxy_c144cac6): ZMQ_XPUB_XSUB_Proxy._initialize: 
+2026-03-31 11:03:51.100 - proxy_backend_xpub_a785b1a1 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyBackendSocketXPUB proxy_backend_xpub_a785b1a1 (state=initializing)>>, params=None) hook for ZMQProxyBackendSocketXPUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpfaqybfe6\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:03:51.101 - proxy_backend_xpub_a785b1a1 - ERROR - Failed for ZMQProxyBackendSocketXPUB (id=proxy_backend_xpub_a785b1a1): ZMQProxyBackendSocketXPUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpfaqybfe6\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:03:51.104 - proxy_frontend_xsub_a785b1a1 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyFrontendSocketXSUB proxy_frontend_xsub_a785b1a1 (state=initializing)>>, params=None) hook for ZMQProxyFrontendSocketXSUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpfaqybfe6\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:03:51.104 - proxy_frontend_xsub_a785b1a1 - ERROR - Failed for ZMQProxyFrontendSocketXSUB (id=proxy_frontend_xsub_a785b1a1): ZMQProxyFrontendSocketXSUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpfaqybfe6\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:03:51.104 - ZMQ_XPUB_XSUB_Proxy_5b06e106 - ERROR - Proxy Socket Initialization Failed: [CancelledError(''), CancelledError('')]
+NoneType: None
+2026-03-31 11:03:51.105 - ZMQ_XPUB_XSUB_Proxy_5b06e106 - ERROR - Proxy Socket Initialization Failed: 
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\zmq\zmq_proxy_base.py", line 177, in _initialize
+    raise LifecycleOperationError(
+aiperf.common.exceptions.LifecycleOperationError
+2026-03-31 11:03:51.106 - ZMQ_XPUB_XSUB_Proxy_5b06e106 - ERROR - Error running Hook(func=<bound method BaseZMQProxy._initialize of <ZMQ_XPUB_XSUB_Proxy ZMQ_XPUB_XSUB_Proxy_5b06e106 (state=initializing)>>, params=None) hook for ZMQ_XPUB_XSUB_Proxy: 
+2026-03-31 11:03:51.106 - ZMQ_XPUB_XSUB_Proxy_5b06e106 - ERROR - Failed for ZMQ_XPUB_XSUB_Proxy (id=ZMQ_XPUB_XSUB_Proxy_5b06e106): ZMQ_XPUB_XSUB_Proxy._initialize: 
+2026-03-31 11:04:38.155 - proxy_backend_xpub_a4686cd1 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyBackendSocketXPUB proxy_backend_xpub_a4686cd1 (state=initializing)>>, params=None) hook for ZMQProxyBackendSocketXPUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpwgsi3cah\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:04:38.156 - proxy_backend_xpub_a4686cd1 - ERROR - Failed for ZMQProxyBackendSocketXPUB (id=proxy_backend_xpub_a4686cd1): ZMQProxyBackendSocketXPUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpwgsi3cah\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:04:38.159 - proxy_frontend_xsub_a4686cd1 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyFrontendSocketXSUB proxy_frontend_xsub_a4686cd1 (state=initializing)>>, params=None) hook for ZMQProxyFrontendSocketXSUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpwgsi3cah\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:04:38.159 - proxy_frontend_xsub_a4686cd1 - ERROR - Failed for ZMQProxyFrontendSocketXSUB (id=proxy_frontend_xsub_a4686cd1): ZMQProxyFrontendSocketXSUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpwgsi3cah\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:04:38.160 - ZMQ_XPUB_XSUB_Proxy_274cdf9d - ERROR - Proxy Socket Initialization Failed: [CancelledError(''), CancelledError('')]
+NoneType: None
+2026-03-31 11:04:38.160 - ZMQ_XPUB_XSUB_Proxy_274cdf9d - ERROR - Proxy Socket Initialization Failed: 
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\zmq\zmq_proxy_base.py", line 177, in _initialize
+    raise LifecycleOperationError(
+aiperf.common.exceptions.LifecycleOperationError
+2026-03-31 11:04:38.162 - ZMQ_XPUB_XSUB_Proxy_274cdf9d - ERROR - Error running Hook(func=<bound method BaseZMQProxy._initialize of <ZMQ_XPUB_XSUB_Proxy ZMQ_XPUB_XSUB_Proxy_274cdf9d (state=initializing)>>, params=None) hook for ZMQ_XPUB_XSUB_Proxy: 
+2026-03-31 11:04:38.162 - ZMQ_XPUB_XSUB_Proxy_274cdf9d - ERROR - Failed for ZMQ_XPUB_XSUB_Proxy (id=ZMQ_XPUB_XSUB_Proxy_274cdf9d): ZMQ_XPUB_XSUB_Proxy._initialize: 
+2026-03-31 11:04:47.289 - proxy_backend_xpub_b7977b99 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyBackendSocketXPUB proxy_backend_xpub_b7977b99 (state=initializing)>>, params=None) hook for ZMQProxyBackendSocketXPUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpr2sowtav\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:04:47.290 - proxy_backend_xpub_b7977b99 - ERROR - Failed for ZMQProxyBackendSocketXPUB (id=proxy_backend_xpub_b7977b99): ZMQProxyBackendSocketXPUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpr2sowtav\\aiperf\\event_bus_proxy_backend.ipc')
+2026-03-31 11:04:47.294 - proxy_frontend_xsub_b7977b99 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyFrontendSocketXSUB proxy_frontend_xsub_b7977b99 (state=initializing)>>, params=None) hook for ZMQProxyFrontendSocketXSUB: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpr2sowtav\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:04:47.294 - proxy_frontend_xsub_b7977b99 - ERROR - Failed for ZMQProxyFrontendSocketXSUB (id=proxy_frontend_xsub_b7977b99): ZMQProxyFrontendSocketXSUB._initialize_socket: Failed to initialize ZMQ socket: Protocol not supported (addr='ipc://C:\\Users\\Bamba\\AppData\\Local\\Temp\\tmpr2sowtav\\aiperf\\event_bus_proxy_frontend.ipc')
+2026-03-31 11:04:47.295 - ZMQ_XPUB_XSUB_Proxy_e416beb7 - ERROR - Proxy Socket Initialization Failed: [CancelledError(''), CancelledError('')]
+NoneType: None
+2026-03-31 11:04:47.295 - ZMQ_XPUB_XSUB_Proxy_e416beb7 - ERROR - Proxy Socket Initialization Failed: 
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\zmq\zmq_proxy_base.py", line 177, in _initialize
+    raise LifecycleOperationError(
+aiperf.common.exceptions.LifecycleOperationError
+2026-03-31 11:04:47.296 - ZMQ_XPUB_XSUB_Proxy_e416beb7 - ERROR - Error running Hook(func=<bound method BaseZMQProxy._initialize of <ZMQ_XPUB_XSUB_Proxy ZMQ_XPUB_XSUB_Proxy_e416beb7 (state=initializing)>>, params=None) hook for ZMQ_XPUB_XSUB_Proxy: 
+2026-03-31 11:04:47.296 - ZMQ_XPUB_XSUB_Proxy_e416beb7 - ERROR - Failed for ZMQ_XPUB_XSUB_Proxy (id=ZMQ_XPUB_XSUB_Proxy_e416beb7): ZMQ_XPUB_XSUB_Proxy._initialize: 
+2026-03-31 11:11:51.849 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._initialize_system_controller of <SystemController system_controller (state=initializing)>>, params=None) hook for SystemController: 
+2026-03-31 11:11:51.850 - system_controller - ERROR - Failed for SystemController (id=system_controller): SystemController._initialize_system_controller: 
+2026-03-31 11:22:11.706 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._initialize_system_controller of <SystemController system_controller (state=initializing)>>, params=None) hook for SystemController: 
+2026-03-31 11:22:11.709 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._initialize_system_controller: ))
+2026-03-31 11:33:32.638 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-03-31 11:33:33.318 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-03-31 11:33:33.847 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-03-31 11:33:33.854 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-03-31 11:33:34.210 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-03-31 11:33:35.242 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-03-31 11:33:35.362 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-03-31 11:33:35.362 - system_controller - INFO - Configuring all services to start profiling
+2026-03-31 11:33:35.373 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-03-31 11:33:35.373 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-03-31 11:33:35.462 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-03-31 11:33:39.244 - system_controller - INFO - Registered Worker (id: 'worker_2e6fab61')
+2026-03-31 11:33:39.504 - system_controller - INFO - Registered Record Processor (id: 'record_processor_ccdf22b4')
+2026-03-31 11:33:40.082 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-03-31 11:33:53.293 - dataset_manager - ERROR - Failed to handle command profile_configure with hook @on_command 🡒 DatasetManager._profile_configure_command: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-03-31 11:33:53.295 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(Failed to perform operation 'Configure Profiling')
+2026-03-31 11:33:53.295 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(Failed to perform operation 'Configure Profiling')))
+2026-03-31 12:09:58.462 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-03-31 12:09:58.942 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-03-31 12:09:58.946 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-03-31 12:09:59.157 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-03-31 12:09:59.165 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-03-31 12:09:59.360 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-03-31 12:09:59.435 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-03-31 12:09:59.435 - system_controller - INFO - Configuring all services to start profiling
+2026-03-31 12:09:59.439 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-03-31 12:09:59.440 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-03-31 12:09:59.491 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-03-31 12:10:03.883 - system_controller - INFO - Registered Record Processor (id: 'record_processor_d810035c')
+2026-03-31 12:10:03.923 - system_controller - INFO - Registered Worker (id: 'worker_d03c1c3c')
+2026-03-31 12:10:04.136 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-03-31 12:10:08.192 - dataset_manager - ERROR - Failed to handle command profile_configure with hook @on_command 🡒 DatasetManager._profile_configure_command: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-03-31 12:10:08.194 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(Failed to perform operation 'Configure Profiling')
+2026-03-31 12:10:08.194 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(Failed to perform operation 'Configure Profiling')))
+2026-03-31 12:12:29.756 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-03-31 12:12:29.829 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-03-31 12:12:30.225 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-03-31 12:12:30.567 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-03-31 12:12:30.591 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-03-31 12:12:30.593 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-03-31 12:12:30.622 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-03-31 12:12:30.622 - system_controller - INFO - Configuring all services to start profiling
+2026-03-31 12:12:30.625 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-03-31 12:12:30.626 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-03-31 12:12:30.680 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-03-31 12:12:35.390 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-03-31 12:12:35.874 - system_controller - INFO - Registered Record Processor (id: 'record_processor_8800f9aa')
+2026-03-31 12:12:35.999 - system_controller - INFO - Registered Worker (id: 'worker_646728be')
+2026-03-31 12:12:37.240 - dataset_manager - ERROR - Failed to handle command profile_configure with hook @on_command 🡒 DatasetManager._profile_configure_command: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-03-31 12:12:37.241 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(Failed to perform operation 'Configure Profiling')
+2026-03-31 12:12:37.241 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(Failed to perform operation 'Configure Profiling')))
+2026-03-31 12:28:07.240 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-03-31 12:28:07.403 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-03-31 12:28:07.478 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-03-31 12:28:07.912 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-03-31 12:28:07.913 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-03-31 12:28:08.042 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-03-31 12:28:08.370 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-03-31 12:28:08.371 - system_controller - INFO - Configuring all services to start profiling
+2026-03-31 12:28:08.383 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-03-31 12:28:08.382 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-03-31 12:28:08.545 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-03-31 12:28:12.877 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-03-31 12:28:13.411 - system_controller - INFO - Registered Worker (id: 'worker_8dbe6c99')
+2026-03-31 12:28:13.486 - system_controller - INFO - Registered Record Processor (id: 'record_processor_dfa2a287')
+2026-03-31 12:28:18.973 - dataset_manager - WARNING - Failed to load tokenizer 'LLaVA-Phi3:latest', but continuing because --use-server-token-count is enabled. Error: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-03-31 12:28:18.973 - dataset_manager - INFO - Tokenizer(s) configured in 10.59 seconds
+2026-03-31 12:28:18.974 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-03-31 12:28:20.267 - CustomDatasetComposer - INFO - Loader MooncakeTraceDatasetLoader can handle the input file data format.
+2026-03-31 12:28:20.274 - CustomDatasetComposer - INFO - Loader SingleTurnDatasetLoader can handle the input file data format.
+2026-03-31 12:28:20.274 - CustomDatasetComposer - ERROR - Error inferring dataset type from file: prompts\ocr_prompt.jsonl: ValueError('Multiple loaders can handle the data format: mooncake_trace and single_turn. Please specify --custom-dataset-type explicitly.')
+Traceback (most recent call last):
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\dataset\composer\custom.py", line 82, in _infer_dataset_type
+    return self._infer_type(data=data, filename=file_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\dataset\composer\custom.py", line 137, in _infer_type
+    raise ValueError(
+ValueError: Multiple loaders can handle the data format: mooncake_trace and single_turn. Please specify --custom-dataset-type explicitly.
+2026-03-31 12:28:20.277 - dataset_manager - ERROR - Failed to handle command profile_configure with hook @on_command 🡒 DatasetManager._profile_configure_command: Multiple loaders can handle the data format: mooncake_trace and single_turn. Please specify --custom-dataset-type explicitly.
+2026-03-31 12:28:20.279 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(Failed to perform operation 'Configure Profiling')
+2026-03-31 12:28:20.279 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(Failed to perform operation 'Configure Profiling')))
+2026-03-31 12:29:55.681 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-03-31 12:29:55.684 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-03-31 12:29:56.101 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-03-31 12:29:56.495 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-03-31 12:29:56.526 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-03-31 12:29:56.531 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-03-31 12:29:57.004 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-03-31 12:29:57.004 - system_controller - INFO - Configuring all services to start profiling
+2026-03-31 12:29:57.006 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-03-31 12:29:57.007 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-03-31 12:29:57.079 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-03-31 12:30:01.536 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-03-31 12:30:01.997 - system_controller - INFO - Registered Record Processor (id: 'record_processor_ced36c99')
+2026-03-31 12:30:02.116 - system_controller - INFO - Registered Worker (id: 'worker_f0762ae3')
+2026-03-31 12:30:03.851 - dataset_manager - WARNING - Failed to load tokenizer 'LLaVA-Phi3:latest', but continuing because --use-server-token-count is enabled. Error: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-03-31 12:30:03.852 - dataset_manager - INFO - Tokenizer(s) configured in 6.84 seconds
+2026-03-31 12:30:03.852 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-03-31 12:30:04.168 - CustomDatasetComposer - INFO - Using preferred sampling strategy for single_turn: sequential
+2026-03-31 12:30:04.550 - MemoryMapDatasetBackingStore_d14d64ef - INFO - Memory-mapped backing store initialized (streaming to C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_2563c01c-c088-4a3a-adee-a2cd5d8cd924\dataset.dat)
+2026-03-31 12:30:04.563 - MemoryMapDatasetBackingStore_d14d64ef - INFO - Data file finalized: 1 conversations, 2.10 MB
+2026-03-31 12:30:04.571 - MemoryMapDatasetBackingStore_d14d64ef - INFO - Index file created: C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_2563c01c-c088-4a3a-adee-a2cd5d8cd924\index.dat
+2026-03-31 12:30:04.571 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_2563c01c-c088-4a3a-adee-a2cd5d8cd924/dataset.dat') index_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_2563c01c-c088-4a3a-adee-a2cd5d8cd924/index.dat') conversation_count=1 total_size_bytes=2198607
+2026-03-31 12:30:04.572 - dataset_manager - INFO - sampling strategy: sequential, unique conversations: 1, unique turn count: 1
+2026-03-31 12:30:04.573 - dataset_manager - INFO - Generating inputs.json file at C:\Users\Bamba\Documents\projet-study-ai\artifacts\LLaVA-Phi3_latest-openai-chat-concurrency1\inputs.json
+2026-03-31 12:30:04.595 - dataset_manager - INFO - inputs.json file generated in 0.02 seconds
+2026-03-31 12:30:04.605 - PhaseOrchestrator_506b4537 - INFO - Initialized 1 phase(s): ['Profiling']
+2026-03-31 12:30:04.871 - dataset_manager - INFO - Dataset client initialized and freed 1 conversations from memory
+2026-03-31 12:30:04.871 - dataset_manager - INFO - Dataset configured in 1.02 seconds
+2026-03-31 12:30:04.873 - system_controller - INFO - All services configured in 7.87 seconds
+2026-03-31 12:30:04.873 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-03-31 12:30:04.878 - system_controller - INFO - All services started profiling successfully
+2026-03-31 12:30:04.878 - system_controller - INFO - AIPerf System is PROFILING
+2026-03-31 12:30:04.890 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-03-31 12:30:04.891 - PhaseRunner - NOTICE - Phase profiling started | target: 10 requests
+2026-03-31 12:30:04.893 - records_manager - INFO - Credit phase start: profiling
+2026-03-31 12:30:12.167 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 47.62ms
+2026-03-31 12:30:12.959 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 42.39ms
+2026-03-31 12:30:14.195 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.27ms
+2026-03-31 12:30:15.948 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.70ms
+2026-03-31 12:30:20.721 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 39.76ms
+2026-03-31 12:30:51.233 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.81ms
+2026-03-31 12:30:52.224 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.92ms
+2026-03-31 12:30:54.537 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 71.30ms
+2026-03-31 12:30:54.855 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 52.88ms
+2026-03-31 12:30:55.606 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 18.14ms
+2026-03-31 12:30:56.099 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.62ms
+2026-03-31 12:30:56.407 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 56.81ms
+2026-03-31 12:30:57.022 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 137.30ms
+2026-03-31 12:30:57.610 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 100.82ms
+2026-03-31 12:30:58.103 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.51ms
+2026-03-31 12:31:05.865 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 27.39ms
+2026-03-31 12:31:15.384 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 45.50ms
+2026-03-31 12:31:15.717 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 79.10ms
+2026-03-31 12:31:16.537 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 72.68ms
+2026-03-31 12:31:17.815 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 48.78ms
+2026-03-31 12:31:23.323 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.75ms
+2026-03-31 12:31:26.343 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 35.90ms
+2026-03-31 12:31:27.874 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 35.14ms
+2026-03-31 12:31:35.438 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 68.38ms
+2026-03-31 12:31:36.714 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 25.66ms
+2026-03-31 12:31:37.484 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 20.83ms
+2026-03-31 12:31:40.922 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 208.58ms
+2026-03-31 12:31:41.217 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 44.63ms
+2026-03-31 12:31:49.779 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 64.42ms
+2026-03-31 12:31:50.078 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 48.67ms
+2026-03-31 12:31:57.829 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 21.93ms
+2026-03-31 12:32:01.369 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 61.87ms
+2026-03-31 12:32:03.383 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 44.14ms
+2026-03-31 12:32:03.701 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 68.58ms
+2026-03-31 12:32:04.759 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 77.04ms
+2026-03-31 12:32:07.804 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 42.38ms
+2026-03-31 12:32:09.950 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 155.45ms
+2026-03-31 12:32:12.196 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.63ms
+2026-03-31 12:32:13.481 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 40.58ms
+2026-03-31 12:32:15.268 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 54.86ms
+2026-03-31 12:32:17.526 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.12ms
+2026-03-31 12:32:18.039 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 29.97ms
+2026-03-31 12:32:22.278 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 17.77ms
+2026-03-31 12:32:23.529 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.38ms
+2026-03-31 12:32:24.532 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 21.43ms
+2026-03-31 12:32:26.042 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 31.65ms
+2026-03-31 12:32:27.063 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 21.96ms
+2026-03-31 12:32:28.586 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 28.73ms
+2026-03-31 12:32:33.072 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.10ms
+2026-03-31 12:32:36.820 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.28ms
+2026-03-31 12:32:42.824 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.74ms
+2026-03-31 12:32:52.320 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.88ms
+2026-03-31 12:32:52.833 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 24.91ms
+2026-03-31 12:32:55.819 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.43ms
+2026-03-31 12:32:58.088 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 31.17ms
+2026-03-31 12:33:01.571 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.39ms
+2026-03-31 12:33:05.320 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.28ms
+2026-03-31 12:33:07.071 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.08ms
+2026-03-31 12:33:08.857 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 50.00ms
+2026-03-31 12:33:10.870 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 30.02ms
+2026-03-31 12:33:11.385 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.78ms
+2026-03-31 12:33:12.410 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 25.52ms
+2026-03-31 12:33:13.418 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 30.11ms
+2026-03-31 12:33:15.193 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 27.09ms
+2026-03-31 12:33:16.197 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.23ms
+2026-03-31 12:33:17.962 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 31.25ms
+2026-03-31 12:33:18.226 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.21ms
+2026-03-31 12:33:22.737 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 23.33ms
+2026-03-31 12:33:24.995 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 31.66ms
+2026-03-31 12:33:27.014 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 20.26ms
+2026-03-31 12:33:30.299 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 38.29ms
+2026-03-31 12:33:34.308 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.55ms
+2026-03-31 12:33:36.083 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 26.59ms
+2026-03-31 12:33:37.852 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 44.57ms
+2026-03-31 12:33:38.616 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 18.58ms
+2026-03-31 12:33:39.132 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 40.09ms
+2026-03-31 12:33:39.524 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 141.10ms
+2026-03-31 12:33:40.023 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.95ms
+2026-03-31 12:33:40.316 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 42.07ms
+2026-03-31 12:33:43.834 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 28.12ms
+2026-03-31 12:34:12.141 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 84.53ms
+2026-03-31 12:34:19.655 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.99ms
+2026-03-31 12:35:04.400 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.48ms
+2026-03-31 12:35:15.411 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 26.43ms
+2026-03-31 12:35:19.456 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 70.89ms
+2026-03-31 12:36:06.228 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.92ms
+2026-03-31 12:36:07.224 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.82ms
+2026-03-31 12:36:26.260 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 46.68ms
+2026-03-31 12:36:28.021 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.33ms
+2026-03-31 12:37:31.775 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.52ms
+2026-03-31 12:37:34.772 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.14ms
+2026-03-31 12:37:41.271 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.59ms
+2026-03-31 12:37:41.903 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:41.969 - AIPerfDashboardUI_3d609af3 - ERROR - Error running Hook(func=<bound method AIPerfTextualApp.on_profiling_progress of AIPerfTextualApp(title='NVIDIA AIPerf', classes={'-dark-mode'}, pseudo_classes={'dark', 'focus'})>, params=None) hook for AIPerfDashboardUI: No screens on stack
+2026-03-31 12:37:42.363 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.364 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.364 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.365 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.366 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.389 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.391 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.423 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.424 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.425 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.433 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.435 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.437 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.438 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.440 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.442 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.443 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.447 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.449 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.450 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.451 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.452 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.453 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.454 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.455 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.456 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.457 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.458 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.462 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.463 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.465 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.466 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.466 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.468 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.469 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.469 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.470 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.471 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.473 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.474 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.474 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.478 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.479 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.480 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.481 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.482 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.483 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.484 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.485 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.486 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.487 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.487 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.489 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.490 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.491 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.492 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.494 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.496 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.497 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.497 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.499 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.500 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.501 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.502 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.503 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.504 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.505 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.507 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.507 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.510 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.511 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.513 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.513 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.514 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.515 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.516 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.517 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.517 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.519 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.519 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.520 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.521 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.522 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.523 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.524 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.527 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.529 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.529 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.530 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.531 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.533 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.533 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.535 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.536 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.537 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.538 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.538 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.540 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.545 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.546 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.547 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.548 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.550 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.551 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.553 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.554 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.554 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.555 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.556 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.557 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.561 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.563 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.565 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.567 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.567 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.568 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.569 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.570 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.571 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.572 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.574 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.580 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.583 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.584 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.585 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.585 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.587 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.588 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.589 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.590 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.591 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.598 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.598 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.599 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.600 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.602 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.602 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.603 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.603 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.605 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.607 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.608 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.614 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.615 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.615 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.617 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.618 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:42.618 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.619 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:42.622 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.622 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.632 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.633 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.634 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.639 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.640 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.640 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.650 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.652 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.655 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.665 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.666 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.666 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.671 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.674 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.675 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.683 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.689 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.698 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.698 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.703 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.704 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.704 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.709 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.712 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.714 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.714 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.720 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.720 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.721 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.731 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.732 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.733 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.739 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.739 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.740 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.740 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.749 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.750 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.751 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.755 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.756 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.756 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.763 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.764 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.764 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.765 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.769 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.770 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.770 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.775 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.779 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.780 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.784 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.785 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.785 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.786 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.790 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.791 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.792 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.799 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.799 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.800 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.805 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.806 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.806 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.807 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.814 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.815 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.815 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.821 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.822 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.823 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.831 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.832 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.832 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.833 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:42.839 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.840 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.841 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.853 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.855 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.855 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.868 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:42.869 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:42.871 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:42.872 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.049 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.050 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.051 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.056 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.057 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.057 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.065 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.066 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.066 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.069 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.072 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.073 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.073 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.082 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.083 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.084 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.090 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.090 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.091 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.096 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.098 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.098 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.100 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.105 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.106 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.107 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.131 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.132 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.132 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.136 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.138 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.138 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.139 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.171 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.172 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.172 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.188 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.188 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.191 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.204 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.206 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.207 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.207 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.223 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.224 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:43.241 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.268 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.268 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.273 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.281 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.283 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.286 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.289 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.291 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.307 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.307 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.314 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.318 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.322 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.336 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.337 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.340 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.351 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.370 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.374 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.382 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.386 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.389 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.396 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.400 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.405 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.408 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.414 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.417 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.421 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.424 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.430 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.434 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.437 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.440 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.447 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.451 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.455 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.460 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.465 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.469 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.473 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.478 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.482 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.486 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.490 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.496 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.500 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.504 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.508 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.515 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.519 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.523 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.528 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.531 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.535 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:43.537 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:43.737 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:43.778 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 17.68ms
+2026-03-31 12:37:43.903 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:44.527 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 17.04ms
+2026-03-31 12:37:45.784 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 24.13ms
+2026-03-31 12:37:46.531 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.60ms
+2026-03-31 12:37:47.036 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 26.57ms
+2026-03-31 12:37:48.528 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 17.34ms
+2026-03-31 12:37:51.069 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:51.240 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:37:51.248 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:37:51.614 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:37:52.185 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:37:52.197 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:37:54.279 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.36ms
+2026-03-31 12:37:54.583 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 53.86ms
+2026-03-31 12:37:59.335 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:37:59.824 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.83ms
+2026-03-31 12:38:00.332 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 24.68ms
+2026-03-31 12:38:01.589 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 32.25ms
+2026-03-31 12:38:02.100 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.13ms
+2026-03-31 12:38:02.388 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 38.27ms
+2026-03-31 12:38:02.599 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:38:02.697 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:38:02.862 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:38:02.921 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 36.27ms
+2026-03-31 12:38:02.952 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:38:03.015 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:38:03.214 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 42.91ms
+2026-03-31 12:38:04.242 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 29.55ms
+2026-03-31 12:38:04.770 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 57.74ms
+2026-03-31 12:38:05.082 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 60.94ms
+2026-03-31 12:38:06.068 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.81ms
+2026-03-31 12:38:06.418 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 99.50ms
+2026-03-31 12:38:06.683 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.20ms
+2026-03-31 12:38:06.756 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:38:07.502 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:38:07.607 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:38:07.762 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 78.79ms
+2026-03-31 12:38:08.804 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 42.19ms
+2026-03-31 12:38:09.071 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.22ms
+2026-03-31 12:38:09.078 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:38:09.453 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 132.05ms
+2026-03-31 12:38:09.712 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_f0762ae3' ('worker')
+2026-03-31 12:38:09.997 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 43.68ms
+2026-03-31 12:38:10.217 - system_controller - WARNING - Received heartbeat from unknown service: 'record_processor_ced36c99' ('record_processor')
+2026-03-31 12:38:10.430 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 182.88ms
+2026-03-31 12:38:11.065 - router_client_0c330392 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQStreamingRouterClient router_client_0c330392 (state=initializing)>>, params=None) hook for ZMQStreamingRouterClient: InitializationError(Failed to initialize ZMQ socket: Address in use (addr='tcp://127.0.0.1:5564'))
+2026-03-31 12:38:11.094 - router_client_0c330392 - ERROR - Failed for ZMQStreamingRouterClient (id=router_client_0c330392): AIPerfMultiError(HookError(ZMQStreamingRouterClient._initialize_socket: InitializationError(Failed to initialize ZMQ socket: Address in use (addr='tcp://127.0.0.1:5564'))))
+2026-03-31 12:38:12.077 - pull_client_aa6d4584 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQPullClient pull_client_aa6d4584 (state=initializing)>>, params=None) hook for ZMQPullClient: InitializationError(Failed to initialize ZMQ socket: Address in use (addr='tcp://127.0.0.1:5557'))
+2026-03-31 12:38:12.146 - pull_client_aa6d4584 - ERROR - Failed for ZMQPullClient (id=pull_client_aa6d4584): AIPerfMultiError(HookError(ZMQPullClient._initialize_socket: InitializationError(Failed to initialize ZMQ socket: Address in use (addr='tcp://127.0.0.1:5557'))))
+2026-03-31 12:38:12.179 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.42ms
+2026-03-31 12:38:13.331 - system_controller - WARNING - Received heartbeat from unknown service: 'timing_manager' ('timing_manager')
+2026-03-31 12:38:13.688 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 20.85ms
+2026-03-31 12:38:14.321 - system_controller - ERROR - Failed to register services: AIPerfError(Service process timing_manager died before registering)
+2026-03-31 12:38:14.322 - system_controller - ERROR - Error running Hook(func=<bound method SystemController._start_services of <SystemController system_controller (state=starting)>>, params=None) hook for SystemController: LifecycleOperationError(AIPerfError(AIPerfError(Service process timing_manager died before registering)))
+2026-03-31 12:38:14.322 - system_controller - ERROR - Failed for SystemController (id=system_controller): AIPerfMultiError(HookError(SystemController._start_services: LifecycleOperationError(AIPerfError(AIPerfError(Service process timing_manager died before registering)))))
+2026-03-31 12:38:14.365 - MemoryMapDatasetBackingStore_d14d64ef - WARNING - Error removing file C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_2563c01c-c088-4a3a-adee-a2cd5d8cd924\dataset.dat: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Bamba\\AppData\\Local\\Temp\\aiperf_mmap_2563c01c-c088-4a3a-adee-a2cd5d8cd924\\dataset.dat'
+2026-03-31 12:38:14.422 - PhaseRunner - NOTICE - Phase profiling sending complete | sent=6, completed=5, in_flight=1 | sessions: sent=6, completed=5
+2026-03-31 12:38:14.423 - PhaseOrchestrator_506b4537 - NOTICE - All credits completed
+2026-03-31 12:38:16.654 - system_controller - WARNING - Received heartbeat from unknown service: 'worker_manager' ('worker_manager')
+2026-03-31 12:38:16.683 - system_controller - WARNING - Received heartbeat from unknown service: 'dataset_manager' ('dataset_manager')
+2026-03-31 12:38:16.742 - system_controller - WARNING - Received heartbeat from unknown service: 'records_manager' ('records_manager')
+2026-03-31 12:44:15.327 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-03-31 12:44:26.088 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-03-31 12:44:26.126 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-03-31 12:44:26.543 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-03-31 12:44:26.708 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-03-31 12:44:26.901 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-03-31 12:44:27.137 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-03-31 12:44:27.578 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-03-31 12:44:27.582 - system_controller - INFO - Configuring all services to start profiling
+2026-03-31 12:44:27.587 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-03-31 12:44:27.588 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-03-31 12:44:27.678 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-03-31 12:44:32.242 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-03-31 12:44:33.295 - system_controller - INFO - Registered Worker (id: 'worker_0073da04')
+2026-03-31 12:44:33.364 - system_controller - INFO - Registered Record Processor (id: 'record_processor_76b510b6')
+2026-03-31 12:44:45.489 - dataset_manager - WARNING - Failed to load tokenizer 'LLaVA-Phi3:latest', but continuing because --use-server-token-count is enabled. Error: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-03-31 12:44:45.493 - dataset_manager - INFO - Tokenizer(s) configured in 17.89 seconds
+2026-03-31 12:44:45.495 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-03-31 12:44:45.960 - CustomDatasetComposer - INFO - Using preferred sampling strategy for single_turn: sequential
+2026-03-31 12:44:46.302 - MemoryMapDatasetBackingStore_06b71549 - INFO - Memory-mapped backing store initialized (streaming to C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_f43fa57d-d316-4ca1-98c1-e54416aee3a9\dataset.dat)
+2026-03-31 12:44:46.318 - MemoryMapDatasetBackingStore_06b71549 - INFO - Data file finalized: 1 conversations, 2.10 MB
+2026-03-31 12:44:46.325 - MemoryMapDatasetBackingStore_06b71549 - INFO - Index file created: C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_f43fa57d-d316-4ca1-98c1-e54416aee3a9\index.dat
+2026-03-31 12:44:46.328 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_f43fa57d-d316-4ca1-98c1-e54416aee3a9/dataset.dat') index_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_f43fa57d-d316-4ca1-98c1-e54416aee3a9/index.dat') conversation_count=1 total_size_bytes=2198607
+2026-03-31 12:44:46.333 - dataset_manager - INFO - sampling strategy: sequential, unique conversations: 1, unique turn count: 1
+2026-03-31 12:44:46.336 - dataset_manager - INFO - Generating inputs.json file at C:\Users\Bamba\Documents\projet-study-ai\artifacts\LLaVA-Phi3_latest-openai-chat-concurrency1\inputs.json
+2026-03-31 12:44:46.351 - dataset_manager - INFO - inputs.json file generated in 0.01 seconds
+2026-03-31 12:44:46.369 - PhaseOrchestrator_5f58c9bf - INFO - Initialized 1 phase(s): ['Profiling']
+2026-03-31 12:44:46.658 - dataset_manager - INFO - Dataset client initialized and freed 1 conversations from memory
+2026-03-31 12:44:46.661 - dataset_manager - INFO - Dataset configured in 1.16 seconds
+2026-03-31 12:44:46.665 - system_controller - INFO - All services configured in 19.08 seconds
+2026-03-31 12:44:46.668 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-03-31 12:44:46.676 - system_controller - INFO - All services started profiling successfully
+2026-03-31 12:44:46.678 - system_controller - INFO - AIPerf System is PROFILING
+2026-03-31 12:44:46.684 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-03-31 12:44:46.689 - PhaseRunner - NOTICE - Phase profiling started | target: 10 requests
+2026-03-31 12:44:46.694 - records_manager - INFO - Credit phase start: profiling
+2026-03-31 12:44:49.194 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 27.07ms
+2026-03-31 12:44:58.795 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 30.39ms
+2026-03-31 12:45:08.475 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.51ms
+2026-03-31 12:45:09.001 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 38.20ms
+2026-03-31 12:45:10.369 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 103.15ms
+2026-03-31 12:45:11.930 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.72ms
+2026-03-31 12:45:14.567 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.57ms
+2026-03-31 12:45:15.607 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 49.93ms
+2026-03-31 12:45:16.865 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 58.73ms
+2026-03-31 12:45:20.474 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.50ms
+2026-03-31 12:45:22.241 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 28.27ms
+2026-03-31 12:45:26.570 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.83ms
+2026-03-31 12:45:35.653 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 96.79ms
+2026-03-31 12:46:12.841 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 34.18ms
+2026-03-31 12:46:14.798 - PhaseRunner - NOTICE - Phase profiling sending complete | sent=1, completed=0, in_flight=1 | sessions: sent=1, completed=0
+2026-03-31 12:46:14.986 - PhaseOrchestrator_5f58c9bf - NOTICE - All credits completed
+2026-03-31 12:50:54.090 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-03-31 12:50:54.433 - proxy_backend_xpub_f9535483 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyBackendSocketXPUB proxy_backend_xpub_f9535483 (state=initializing)>>, params=None) hook for ZMQProxyBackendSocketXPUB: InitializationError(Failed to initialize ZMQ socket: Address in use (addr='tcp://127.0.0.1:5664'))
+2026-03-31 12:50:54.437 - proxy_backend_xpub_f9535483 - ERROR - Failed for ZMQProxyBackendSocketXPUB (id=proxy_backend_xpub_f9535483): AIPerfMultiError(HookError(ZMQProxyBackendSocketXPUB._initialize_socket: InitializationError(Failed to initialize ZMQ socket: Address in use (addr='tcp://127.0.0.1:5664'))))
+2026-03-31 12:50:54.450 - proxy_frontend_xsub_f9535483 - ERROR - Error running Hook(func=<bound method BaseZMQClient._initialize_socket of <ZMQProxyFrontendSocketXSUB proxy_frontend_xsub_f9535483 (state=initializing)>>, params=None) hook for ZMQProxyFrontendSocketXSUB: InitializationError(Failed to initialize ZMQ socket: Address in use (addr='tcp://127.0.0.1:5663'))
+2026-03-31 12:50:54.453 - proxy_frontend_xsub_f9535483 - ERROR - Failed for ZMQProxyFrontendSocketXSUB (id=proxy_frontend_xsub_f9535483): AIPerfMultiError(HookError(ZMQProxyFrontendSocketXSUB._initialize_socket: InitializationError(Failed to initialize ZMQ socket: Address in use (addr='tcp://127.0.0.1:5663'))))
+2026-03-31 12:50:54.457 - ZMQ_XPUB_XSUB_Proxy_a64775ae - ERROR - Proxy Socket Initialization Failed: [CancelledError(''), CancelledError('')]
+NoneType: None
+2026-03-31 12:50:54.460 - ZMQ_XPUB_XSUB_Proxy_a64775ae - ERROR - Proxy Socket Initialization Failed: LifecycleOperationError(CancelledError())
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bamba\Documents\projet-study-ai\venv-llm\Lib\site-packages\aiperf\zmq\zmq_proxy_base.py", line 177, in _initialize
+    raise LifecycleOperationError(
+aiperf.common.exceptions.LifecycleOperationError: LifecycleOperationError(CancelledError())
+2026-03-31 12:50:54.607 - ZMQ_XPUB_XSUB_Proxy_a64775ae - ERROR - Error running Hook(func=<bound method BaseZMQProxy._initialize of <ZMQ_XPUB_XSUB_Proxy ZMQ_XPUB_XSUB_Proxy_a64775ae (state=initializing)>>, params=None) hook for ZMQ_XPUB_XSUB_Proxy: LifecycleOperationError(CancelledError())
+2026-03-31 12:50:54.612 - ZMQ_XPUB_XSUB_Proxy_a64775ae - ERROR - Failed for ZMQ_XPUB_XSUB_Proxy (id=ZMQ_XPUB_XSUB_Proxy_a64775ae): AIPerfMultiError(HookError(ZMQ_XPUB_XSUB_Proxy._initialize: LifecycleOperationError(CancelledError())))
+2026-03-31 13:00:07.821 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-03-31 13:00:18.090 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-03-31 13:00:18.143 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-03-31 13:00:18.959 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-03-31 13:00:18.964 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-03-31 13:00:19.033 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-03-31 13:00:19.315 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-03-31 13:00:19.485 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-03-31 13:00:19.487 - system_controller - INFO - Configuring all services to start profiling
+2026-03-31 13:00:19.492 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-03-31 13:00:19.494 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-03-31 13:00:19.548 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-03-31 13:00:24.222 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-03-31 13:00:26.105 - system_controller - INFO - Registered Worker (id: 'worker_dfd0ffde')
+2026-03-31 13:00:26.265 - system_controller - INFO - Registered Record Processor (id: 'record_processor_36b38c57')
+2026-03-31 13:00:36.826 - dataset_manager - WARNING - Failed to load tokenizer 'LLaVA-Phi3:latest', but continuing because --use-server-token-count is enabled. Error: TokenizerError(Failed to load tokenizer 'LLaVA-Phi3:latest')
+2026-03-31 13:00:36.831 - dataset_manager - INFO - Tokenizer(s) configured in 17.33 seconds
+2026-03-31 13:00:36.833 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-03-31 13:00:37.318 - CustomDatasetComposer - INFO - Using preferred sampling strategy for single_turn: sequential
+2026-03-31 13:00:37.720 - MemoryMapDatasetBackingStore_f02a9df9 - INFO - Memory-mapped backing store initialized (streaming to C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_16860453-8b8a-4645-908a-5fbe80db85df\dataset.dat)
+2026-03-31 13:00:37.735 - MemoryMapDatasetBackingStore_f02a9df9 - INFO - Data file finalized: 1 conversations, 2.10 MB
+2026-03-31 13:00:37.740 - MemoryMapDatasetBackingStore_f02a9df9 - INFO - Index file created: C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_16860453-8b8a-4645-908a-5fbe80db85df\index.dat
+2026-03-31 13:00:37.744 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_16860453-8b8a-4645-908a-5fbe80db85df/dataset.dat') index_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_16860453-8b8a-4645-908a-5fbe80db85df/index.dat') conversation_count=1 total_size_bytes=2198607
+2026-03-31 13:00:37.752 - dataset_manager - INFO - sampling strategy: sequential, unique conversations: 1, unique turn count: 1
+2026-03-31 13:00:37.757 - dataset_manager - INFO - Generating inputs.json file at C:\Users\Bamba\Documents\projet-study-ai\artifacts\LLaVA-Phi3_latest-openai-chat-concurrency1\inputs.json
+2026-03-31 13:00:37.775 - dataset_manager - INFO - inputs.json file generated in 0.01 seconds
+2026-03-31 13:00:37.791 - PhaseOrchestrator_b93e1ef0 - INFO - Initialized 1 phase(s): ['Profiling']
+2026-03-31 13:00:38.052 - dataset_manager - INFO - Dataset client initialized and freed 1 conversations from memory
+2026-03-31 13:00:38.055 - dataset_manager - INFO - Dataset configured in 1.22 seconds
+2026-03-31 13:00:38.059 - system_controller - INFO - All services configured in 18.57 seconds
+2026-03-31 13:00:38.062 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-03-31 13:00:38.071 - system_controller - INFO - All services started profiling successfully
+2026-03-31 13:00:38.072 - system_controller - INFO - AIPerf System is PROFILING
+2026-03-31 13:00:38.079 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-03-31 13:00:38.083 - PhaseRunner - NOTICE - Phase profiling started | target: 10 requests
+2026-03-31 13:00:38.087 - records_manager - INFO - Credit phase start: profiling
+2026-03-31 13:00:44.567 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.15ms
+2026-03-31 13:01:01.199 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 32.69ms
+2026-03-31 13:01:06.735 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.14ms
+2026-03-31 13:01:13.149 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.13ms
+2026-03-31 13:01:21.903 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 18.67ms
+2026-03-31 13:01:41.949 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.74ms
+2026-03-31 13:01:43.197 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.49ms
+2026-03-31 13:03:54.534 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 38.39ms
+2026-03-31 13:03:57.608 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 20.10ms
+2026-03-31 13:03:58.164 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 29.43ms
+2026-03-31 13:04:00.146 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.50ms
+2026-03-31 13:04:01.492 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 59.49ms
+2026-03-31 13:04:03.477 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.91ms
+2026-03-31 13:04:05.426 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 41.23ms
+2026-03-31 13:04:21.020 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.84ms
+2026-03-31 13:06:50.772 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.46ms
+2026-03-31 13:06:55.598 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.17ms
+2026-03-31 13:08:29.368 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 29.07ms
+2026-03-31 13:08:30.017 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.58ms
+2026-03-31 13:08:30.861 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 22.14ms
+2026-03-31 13:08:33.294 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 29.23ms
+2026-03-31 13:08:35.072 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.52ms
+2026-03-31 13:08:42.159 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 24.45ms
+2026-03-31 13:08:42.697 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.88ms
+2026-03-31 13:08:44.856 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 18.58ms
+2026-03-31 13:09:05.035 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 40.72ms
+2026-03-31 13:09:09.193 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.48ms
+2026-03-31 13:09:13.320 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.04ms
+2026-03-31 13:09:14.380 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.04ms
+2026-03-31 13:09:32.928 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 42.59ms
+2026-03-31 13:09:43.852 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.72ms
+2026-03-31 13:10:09.411 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 26.25ms
+2026-03-31 13:10:14.772 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.22ms
+2026-03-31 13:10:30.886 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 47.74ms
+2026-03-31 13:10:32.738 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 24.73ms
+2026-03-31 13:10:33.548 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 38.51ms
+2026-03-31 13:10:35.443 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.53ms
+2026-03-31 13:10:38.026 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 32.58ms
+2026-03-31 13:10:40.247 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 108.15ms
+2026-03-31 13:10:41.781 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 93.48ms
+2026-03-31 13:10:43.529 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 34.76ms
+2026-03-31 13:10:44.579 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 21.90ms
+2026-03-31 13:10:50.749 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 35.99ms
+2026-03-31 13:10:52.025 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.10ms
+2026-03-31 13:10:55.826 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.96ms
+2026-03-31 13:11:13.847 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 40.54ms
+2026-03-31 13:11:35.628 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 238.73ms
+2026-03-31 13:11:37.274 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 467.15ms
+2026-03-31 13:11:40.446 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.16ms
+2026-03-31 13:11:44.203 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 21.99ms
+2026-03-31 13:11:56.861 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 23.20ms
+2026-03-31 13:12:02.092 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 98.56ms
+2026-03-31 13:12:25.446 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.47ms
+2026-03-31 13:12:28.568 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 26.98ms
+2026-03-31 13:12:37.200 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 65.16ms
+2026-03-31 13:12:38.541 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 31.86ms
+2026-03-31 13:13:09.256 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.38ms
+2026-03-31 13:13:10.237 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 70.53ms
+2026-03-31 13:13:14.502 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 116.86ms
+2026-03-31 13:13:20.162 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 73.72ms
+2026-03-31 13:13:20.842 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 35.30ms
+2026-03-31 13:13:27.108 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.90ms
+2026-03-31 13:13:44.049 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 38.70ms
+2026-03-31 13:13:50.997 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 64.08ms
+2026-03-31 13:14:13.811 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.65ms
+2026-03-31 13:14:21.727 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 40.99ms
+2026-03-31 13:14:39.703 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 21.36ms
+2026-03-31 13:15:06.530 - PhaseRunner - NOTICE - Phase profiling sending complete | sent=10, completed=9, in_flight=1 | sessions: sent=10, completed=9
+2026-03-31 13:15:06.588 - records_manager - INFO - Sent 10 requests. Waiting for all to complete...
+2026-03-31 13:15:06.723 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.25ms
+2026-03-31 13:15:11.022 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.51ms
+2026-03-31 13:15:11.804 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.61ms
+2026-03-31 13:15:12.332 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.48ms
+2026-03-31 13:15:12.600 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.48ms
+2026-03-31 13:15:12.866 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.29ms
+2026-03-31 13:15:13.384 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.11ms
+2026-03-31 13:15:13.651 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.87ms
+2026-03-31 13:15:15.158 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.22ms
+2026-03-31 13:15:15.423 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.19ms
+2026-03-31 13:15:15.690 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.93ms
+2026-03-31 13:15:15.956 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.99ms
+2026-03-31 13:15:16.223 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.98ms
+2026-03-31 13:15:16.488 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.30ms
+2026-03-31 13:15:16.754 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.14ms
+2026-03-31 13:15:17.019 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.45ms
+2026-03-31 13:15:18.307 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.85ms
+2026-03-31 13:15:18.575 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.31ms
+2026-03-31 13:15:19.336 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.12ms
+2026-03-31 13:15:19.673 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.79ms
+2026-03-31 13:15:20.452 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.39ms
+2026-03-31 13:15:22.957 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.24ms
+2026-03-31 13:15:23.614 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.81ms
+2026-03-31 13:15:25.046 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.79ms
+2026-03-31 13:15:27.097 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.12ms
+2026-03-31 13:15:27.380 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.52ms
+2026-03-31 13:15:27.762 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 17.58ms
+2026-03-31 13:15:28.541 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.12ms
+2026-03-31 13:15:29.216 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.06ms
+2026-03-31 13:15:29.615 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.41ms
+2026-03-31 13:15:30.144 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.48ms
+2026-03-31 13:15:30.412 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.41ms
+2026-03-31 13:15:30.678 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.12ms
+2026-03-31 13:15:31.954 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.79ms
+2026-03-31 13:15:32.221 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.58ms
+2026-03-31 13:15:32.489 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.55ms
+2026-03-31 13:15:33.288 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.54ms
+2026-03-31 13:15:34.213 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.86ms
+2026-03-31 13:15:34.774 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.05ms
+2026-03-31 13:15:35.676 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.58ms
+2026-03-31 13:15:38.202 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.47ms
+2026-03-31 13:15:38.468 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.94ms
+2026-03-31 13:15:40.143 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.52ms
+2026-03-31 13:15:40.409 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.30ms
+2026-03-31 13:15:40.672 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.52ms
+2026-03-31 13:15:43.207 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.84ms
+2026-03-31 13:15:43.473 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.54ms
+2026-03-31 13:15:43.739 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.50ms
+2026-03-31 13:15:44.006 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.10ms
+2026-03-31 13:15:44.551 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.06ms
+2026-03-31 13:15:44.819 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.90ms
+2026-03-31 13:15:45.348 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.11ms
+2026-03-31 13:15:45.615 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.44ms
+2026-03-31 13:15:45.879 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.70ms
+2026-03-31 13:15:46.143 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.45ms
+2026-03-31 13:15:46.410 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.91ms
+2026-03-31 13:15:46.673 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.98ms
+2026-03-31 13:15:47.189 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.73ms
+2026-03-31 13:15:47.455 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.87ms
+2026-03-31 13:15:47.720 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.23ms
+2026-03-31 13:15:47.987 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.82ms
+2026-03-31 13:15:48.253 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.21ms
+2026-03-31 13:15:48.519 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.63ms
+2026-03-31 13:15:48.786 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.70ms
+2026-03-31 13:15:50.310 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.04ms
+2026-03-31 13:15:50.577 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.72ms
+2026-03-31 13:15:50.843 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.02ms
+2026-03-31 13:15:51.112 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.36ms
+2026-03-31 13:15:52.890 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.45ms
+2026-03-31 13:15:53.155 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.78ms
+2026-03-31 13:15:54.929 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.86ms
+2026-03-31 13:15:55.195 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.07ms
+2026-03-31 13:15:55.462 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.91ms
+2026-03-31 13:15:55.727 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.46ms
+2026-03-31 13:15:55.993 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.03ms
+2026-03-31 13:15:56.255 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.05ms
+2026-03-31 13:15:56.782 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.13ms
+2026-03-31 13:15:57.812 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.50ms
+2026-03-31 13:15:58.608 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.22ms
+2026-03-31 13:15:58.875 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.92ms
+2026-03-31 13:15:59.902 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.28ms
+2026-03-31 13:16:00.168 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.61ms
+2026-03-31 13:16:00.686 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.09ms
+2026-03-31 13:16:00.950 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.11ms
+2026-03-31 13:16:03.230 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.05ms
+2026-03-31 13:16:03.998 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.31ms
+2026-03-31 13:16:04.263 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.87ms
+2026-03-31 13:16:04.531 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.49ms
+2026-03-31 13:16:04.796 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.03ms
+2026-03-31 13:16:05.062 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.07ms
+2026-03-31 13:16:05.328 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.08ms
+2026-03-31 13:16:05.592 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.54ms
+2026-03-31 13:16:05.858 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.37ms
+2026-03-31 13:16:06.388 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.13ms
+2026-03-31 13:16:08.162 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.93ms
+2026-03-31 13:16:09.174 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.40ms
+2026-03-31 13:16:09.440 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.98ms
+2026-03-31 13:16:09.970 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.51ms
+2026-03-31 13:16:10.236 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.03ms
+2026-03-31 13:16:10.501 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.95ms
+2026-03-31 13:16:10.767 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.20ms
+2026-03-31 13:16:13.556 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.79ms
+2026-03-31 13:16:14.324 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.16ms
+2026-03-31 13:16:14.589 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.28ms
+2026-03-31 13:16:14.855 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.65ms
+2026-03-31 13:16:15.374 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.54ms
+2026-03-31 13:16:16.647 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.71ms
+2026-03-31 13:16:16.911 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.87ms
+2026-03-31 13:16:18.691 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.49ms
+2026-03-31 13:16:19.220 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.83ms
+2026-03-31 13:16:19.488 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.11ms
+2026-03-31 13:16:19.757 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.65ms
+2026-03-31 13:16:20.181 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.20ms
+2026-03-31 13:16:20.978 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.28ms
+2026-03-31 13:16:21.391 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.94ms
+2026-03-31 13:16:21.932 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.71ms
+2026-03-31 13:16:22.212 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.49ms
+2026-03-31 13:16:22.477 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.59ms
+2026-03-31 13:16:22.743 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.97ms
+2026-03-31 13:16:23.025 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.10ms
+2026-03-31 13:16:24.059 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.01ms
+2026-03-31 13:16:24.585 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.84ms
+2026-03-31 13:16:24.852 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.88ms
+2026-03-31 13:16:25.388 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.70ms
+2026-03-31 13:16:26.450 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 21.45ms
+2026-03-31 13:16:35.434 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.66ms
+2026-03-31 13:16:35.701 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.03ms
+2026-03-31 13:16:35.966 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.92ms
+2026-03-31 13:16:36.250 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.98ms
+2026-03-31 13:16:37.529 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.81ms
+2026-03-31 13:16:37.792 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.83ms
+2026-03-31 13:16:38.060 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.60ms
+2026-03-31 13:16:38.325 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.75ms
+2026-03-31 13:16:40.856 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.80ms
+2026-03-31 13:16:41.123 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.65ms
+2026-03-31 13:16:42.393 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.77ms
+2026-03-31 13:16:42.661 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.75ms
+2026-03-31 13:16:42.927 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.01ms
+2026-03-31 13:16:43.195 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.79ms
+2026-03-31 13:16:45.467 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.95ms
+2026-03-31 13:16:45.736 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.44ms
+2026-03-31 13:16:46.506 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.62ms
+2026-03-31 13:16:46.772 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.10ms
+2026-03-31 13:16:47.039 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.13ms
+2026-03-31 13:16:47.307 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.59ms
+2026-03-31 13:16:47.574 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.04ms
+2026-03-31 13:16:47.856 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.41ms
+2026-03-31 13:16:48.125 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.15ms
+2026-03-31 13:16:48.392 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.34ms
+2026-03-31 13:16:48.909 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.42ms
+2026-03-31 13:16:49.173 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.48ms
+2026-03-31 13:16:49.955 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.45ms
+2026-03-31 13:16:50.223 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.96ms
+2026-03-31 13:16:50.990 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.76ms
+2026-03-31 13:16:51.489 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.42ms
+2026-03-31 13:16:52.015 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.67ms
+2026-03-31 13:16:52.542 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.63ms
+2026-03-31 13:16:53.131 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.27ms
+2026-03-31 13:16:53.411 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 23.63ms
+2026-03-31 13:16:53.676 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.27ms
+2026-03-31 13:16:53.942 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.38ms
+2026-03-31 13:16:54.207 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.20ms
+2026-03-31 13:16:54.474 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.01ms
+2026-03-31 13:16:54.741 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.13ms
+2026-03-31 13:16:55.005 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.80ms
+2026-03-31 13:16:56.287 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.02ms
+2026-03-31 13:16:59.080 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.36ms
+2026-03-31 13:16:59.848 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.36ms
+2026-03-31 13:17:00.115 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.97ms
+2026-03-31 13:17:01.148 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.19ms
+2026-03-31 13:17:02.417 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.63ms
+2026-03-31 13:17:02.684 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.71ms
+2026-03-31 13:17:03.214 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.59ms
+2026-03-31 13:17:03.731 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.77ms
+2026-03-31 13:17:03.997 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.32ms
+2026-03-31 13:17:04.265 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.72ms
+2026-03-31 13:17:04.533 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.25ms
+2026-03-31 13:17:04.799 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.41ms
+2026-03-31 13:17:05.332 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 17.17ms
+2026-03-31 13:17:05.600 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.18ms
+2026-03-31 13:17:05.868 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.55ms
+2026-03-31 13:17:06.387 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.87ms
+2026-03-31 13:17:07.156 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.63ms
+2026-03-31 13:17:07.670 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.89ms
+2026-03-31 13:17:07.940 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.98ms
+2026-03-31 13:17:08.460 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.31ms
+2026-03-31 13:17:08.724 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.47ms
+2026-03-31 13:17:08.991 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.38ms
+2026-03-31 13:17:09.256 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.67ms
+2026-03-31 13:17:09.536 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 25.61ms
+2026-03-31 13:17:09.803 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.04ms
+2026-03-31 13:17:10.069 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.06ms
+2026-03-31 13:17:10.333 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.29ms
+2026-03-31 13:17:10.601 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.33ms
+2026-03-31 13:17:11.398 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 28.86ms
+2026-03-31 13:17:12.940 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.11ms
+2026-03-31 13:17:13.236 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.13ms
+2026-03-31 13:17:13.520 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.07ms
+2026-03-31 13:17:15.361 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 18.95ms
+2026-03-31 13:17:15.627 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.05ms
+2026-03-31 13:17:15.893 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.98ms
+2026-03-31 13:17:16.176 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.11ms
+2026-03-31 13:17:16.442 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.04ms
+2026-03-31 13:17:18.483 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.48ms
+2026-03-31 13:17:18.749 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.51ms
+2026-03-31 13:17:19.059 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.26ms
+2026-03-31 13:17:19.325 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.75ms
+2026-03-31 13:17:20.089 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.94ms
+2026-03-31 13:17:20.630 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.41ms
+2026-03-31 13:17:20.896 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.07ms
+2026-03-31 13:17:21.161 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.18ms
+2026-03-31 13:17:21.426 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.23ms
+2026-03-31 13:17:21.692 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.39ms
+2026-03-31 13:17:22.463 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.86ms
+2026-03-31 13:17:22.727 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.62ms
+2026-03-31 13:17:22.995 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.90ms
+2026-03-31 13:17:24.771 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.15ms
+2026-03-31 13:17:25.037 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.36ms
+2026-03-31 13:17:25.300 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.08ms
+2026-03-31 13:17:25.814 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.12ms
+2026-03-31 13:17:26.082 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.93ms
+2026-03-31 13:17:26.859 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.85ms
+2026-03-31 13:17:27.124 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.61ms
+2026-03-31 13:17:27.390 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.55ms
+2026-03-31 13:17:27.658 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.06ms
+2026-03-31 13:17:27.923 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.71ms
+2026-03-31 13:17:28.191 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.38ms
+2026-03-31 13:17:28.709 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.48ms
+2026-03-31 13:17:28.975 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.18ms
+2026-03-31 13:17:29.239 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.95ms
+2026-03-31 13:17:29.506 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.35ms
+2026-03-31 13:17:29.771 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.54ms
+2026-03-31 13:17:31.053 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.68ms
+2026-03-31 13:17:31.322 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.43ms
+2026-03-31 13:17:31.600 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 23.15ms
+2026-03-31 13:17:32.366 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.54ms
+2026-03-31 13:17:32.633 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.65ms
+2026-03-31 13:17:32.900 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.94ms
+2026-03-31 13:17:33.167 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.64ms
+2026-03-31 13:17:34.184 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.73ms
+2026-03-31 13:17:34.449 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.39ms
+2026-03-31 13:17:34.716 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.89ms
+2026-03-31 13:17:34.980 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.38ms
+2026-03-31 13:17:35.248 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.33ms
+2026-03-31 13:17:36.771 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.43ms
+2026-03-31 13:17:37.039 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.05ms
+2026-03-31 13:17:37.306 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.70ms
+2026-03-31 13:17:37.573 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.86ms
+2026-03-31 13:17:37.838 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.87ms
+2026-03-31 13:17:38.105 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.54ms
+2026-03-31 13:17:38.369 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.18ms
+2026-03-31 13:17:39.647 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.05ms
+2026-03-31 13:17:39.911 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.11ms
+2026-03-31 13:17:41.701 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.37ms
+2026-03-31 13:17:41.967 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.02ms
+2026-03-31 13:17:42.485 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.05ms
+2026-03-31 13:17:42.752 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.41ms
+2026-03-31 13:17:43.018 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.22ms
+2026-03-31 13:17:43.283 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.50ms
+2026-03-31 13:17:45.043 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.49ms
+2026-03-31 13:17:45.308 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.44ms
+2026-03-31 13:17:45.573 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.80ms
+2026-03-31 13:17:45.840 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.16ms
+2026-03-31 13:17:46.106 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.79ms
+2026-03-31 13:17:46.624 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.23ms
+2026-03-31 13:17:46.890 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.31ms
+2026-03-31 13:17:47.158 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.00ms
+2026-03-31 13:17:47.426 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.64ms
+2026-03-31 13:17:47.710 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.52ms
+2026-03-31 13:17:47.991 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.93ms
+2026-03-31 13:17:48.257 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.87ms
+2026-03-31 13:17:50.792 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.95ms
+2026-03-31 13:17:51.059 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.39ms
+2026-03-31 13:17:51.578 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.66ms
+2026-03-31 13:17:51.879 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.54ms
+2026-03-31 13:17:52.143 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.21ms
+2026-03-31 13:17:53.919 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.76ms
+2026-03-31 13:17:54.185 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.62ms
+2026-03-31 13:17:54.451 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.19ms
+2026-03-31 13:17:54.970 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.49ms
+2026-03-31 13:17:55.237 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.85ms
+2026-03-31 13:17:56.256 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.75ms
+2026-03-31 13:17:56.523 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.41ms
+2026-03-31 13:17:57.809 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.67ms
+2026-03-31 13:17:58.383 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 23.00ms
+2026-03-31 13:17:58.660 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.07ms
+2026-03-31 13:17:58.925 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.63ms
+2026-03-31 13:17:59.189 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.33ms
+2026-03-31 13:17:59.455 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.23ms
+2026-03-31 13:17:59.720 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.01ms
+2026-03-31 13:17:59.986 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.67ms
+2026-03-31 13:18:01.018 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.74ms
+2026-03-31 13:18:01.285 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.04ms
+2026-03-31 13:18:05.317 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.49ms
+2026-03-31 13:18:05.586 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.37ms
+2026-03-31 13:18:05.854 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.32ms
+2026-03-31 13:18:06.122 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.28ms
+2026-03-31 13:18:08.154 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.99ms
+2026-03-31 13:18:08.418 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.64ms
+2026-03-31 13:18:08.933 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.95ms
+2026-03-31 13:18:09.726 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 28.58ms
+2026-03-31 13:18:09.991 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.57ms
+2026-03-31 13:18:10.271 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.20ms
+2026-03-31 13:18:10.927 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.38ms
+2026-03-31 13:18:11.192 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.71ms
+2026-03-31 13:18:11.458 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.16ms
+2026-03-31 13:18:11.723 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.90ms
+2026-03-31 13:18:11.991 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.63ms
+2026-03-31 13:18:12.257 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.26ms
+2026-03-31 13:18:12.363 - PhaseRunner - NOTICE - Phase profiling complete | completed=10, cancelled=0, errors=0 | sessions: completed=10, cancelled=0 | elapsed=1054.28s
+2026-03-31 13:18:12.388 - PhaseOrchestrator_b93e1ef0 - NOTICE - All credits completed
+2026-03-31 13:18:12.402 - records_manager - INFO - Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, start_ns=1774962038083072500, sent_end_ns=1774962906523417500, requests_end_ns=1774963092358948800, total_expected_requests=10, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=10, final_requests_cancelled=0, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=False, grace_period_timeout_triggered=False, was_cancelled=False, records_end_ns=None, success_records=9, error_records=0)
+2026-03-31 13:18:12.437 - records_manager - NOTICE - All requests have completed, please wait for the results to be processed (currently 9 of 10 records processed)...
+2026-03-31 13:18:12.455 - records_manager - INFO - All credits complete, please wait for the results to be processed...
+2026-03-31 13:18:12.426 - system_controller - INFO - Received credits complete from 'timing_manager'
+2026-03-31 13:18:12.523 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.07ms
+2026-03-31 13:18:12.582 - records_manager - INFO - Processed 10 valid requests and 0 errors (10 total).
+2026-03-31 13:18:12.584 - records_manager - INFO - Received all records, processing now...
+2026-03-31 13:18:12.626 - records_manager - INFO - Waiting 1.7s for server metrics flush period...
+2026-03-31 13:18:12.788 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.13ms
+2026-03-31 13:18:13.303 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.74ms
+2026-03-31 13:18:13.570 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.35ms
+2026-03-31 13:18:13.836 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.11ms
+2026-03-31 13:18:14.101 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.87ms
+2026-03-31 13:18:14.368 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.03ms
+2026-03-31 13:18:14.375 - records_manager - INFO - Processing records results...
+2026-03-31 13:18:14.626 - records_manager - INFO - _finalize_and_process_results completed
+2026-03-31 13:18:14.638 - system_controller - INFO - All results received, initiating shutdown
+2026-03-31 13:18:15.458 - ExporterManager - INFO - Exporting all records
+2026-03-31 13:18:16.107 - ExporterManager - INFO - Exporting console data
+2026-03-31 17:20:01.851 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-03-31 17:20:11.354 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-03-31 17:20:11.895 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-03-31 17:20:11.899 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-03-31 17:20:12.082 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-03-31 17:20:12.269 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-03-31 17:20:13.634 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-03-31 17:20:13.959 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-03-31 17:20:13.961 - system_controller - INFO - Configuring all services to start profiling
+2026-03-31 17:20:13.970 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-03-31 17:20:13.970 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-03-31 17:20:14.022 - system_controller - INFO - Server metrics disabled - no Prometheus endpoints reachable
+2026-03-31 17:20:17.230 - system_controller - INFO - Registered Worker (id: 'worker_b71b1c1a')
+2026-03-31 17:20:17.251 - system_controller - INFO - Registered Record Processor (id: 'record_processor_f9b2f87c')
+2026-03-31 17:20:18.591 - system_controller - INFO - GPU telemetry disabled - no DCGM endpoints reachable
+2026-03-31 17:21:01.561 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/Phi-3-mini-4k-instruct "HTTP/1.1 200 OK"
+2026-03-31 17:21:01.971 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-31 17:21:02.137 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/config.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:02.312 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/config.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:02.822 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-31 17:21:02.992 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:03.161 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:03.594 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-31 17:21:03.761 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:04.168 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/Phi-3-mini-4k-instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-03-31 17:21:04.577 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/Phi-3-mini-4k-instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-03-31 17:21:05.006 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-31 17:21:05.173 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:05.371 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:06.553 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/tokenizer.model "HTTP/1.1 302 Found"
+2026-03-31 17:21:06.555 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-03-31 17:21:07.063 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/Phi-3-mini-4k-instruct/xet-read-token/f39ac1d28e925b323eae81227eaba4464caced4e "HTTP/1.1 200 OK"
+2026-03-31 17:21:09.485 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/added_tokens.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-31 17:21:09.654 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/added_tokens.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:09.825 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/added_tokens.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:10.240 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-31 17:21:10.406 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:10.582 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/Phi-3-mini-4k-instruct/f39ac1d28e925b323eae81227eaba4464caced4e/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-03-31 17:21:11.000 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-03-31 17:21:11.422 - dataset_manager - INFO - Tokenizer(s) configured in 57.44 seconds
+2026-03-31 17:21:11.423 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-03-31 17:21:13.370 - CustomDatasetComposer - INFO - Using preferred sampling strategy for single_turn: sequential
+2026-03-31 17:21:13.772 - MemoryMapDatasetBackingStore_89e8f276 - INFO - Memory-mapped backing store initialized (streaming to C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_677e4370-4b2f-47aa-bd4c-9e8c88103913\dataset.dat)
+2026-03-31 17:21:13.794 - MemoryMapDatasetBackingStore_89e8f276 - INFO - Data file finalized: 1 conversations, 2.10 MB
+2026-03-31 17:21:13.799 - MemoryMapDatasetBackingStore_89e8f276 - INFO - Index file created: C:\Users\Bamba\AppData\Local\Temp\aiperf_mmap_677e4370-4b2f-47aa-bd4c-9e8c88103913\index.dat
+2026-03-31 17:21:13.800 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_677e4370-4b2f-47aa-bd4c-9e8c88103913/dataset.dat') index_file_path=WindowsPath('C:/Users/Bamba/AppData/Local/Temp/aiperf_mmap_677e4370-4b2f-47aa-bd4c-9e8c88103913/index.dat') conversation_count=1 total_size_bytes=2198607
+2026-03-31 17:21:13.806 - dataset_manager - INFO - sampling strategy: sequential, unique conversations: 1, unique turn count: 1
+2026-03-31 17:21:13.815 - dataset_manager - INFO - Generating inputs.json file at C:\Users\Bamba\Documents\projet-study-ai\artifacts\LLaVA-Phi3_latest-openai-chat-concurrency1\inputs.json
+2026-03-31 17:21:13.827 - dataset_manager - INFO - inputs.json file generated in 0.01 seconds
+2026-03-31 17:21:13.837 - PhaseOrchestrator_e652129f - INFO - Initialized 1 phase(s): ['Profiling']
+2026-03-31 17:21:14.021 - dataset_manager - INFO - Dataset client initialized and freed 1 conversations from memory
+2026-03-31 17:21:14.023 - dataset_manager - INFO - Dataset configured in 2.60 seconds
+2026-03-31 17:21:14.026 - system_controller - INFO - All services configured in 60.06 seconds
+2026-03-31 17:21:14.028 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-03-31 17:21:14.036 - system_controller - INFO - All services started profiling successfully
+2026-03-31 17:21:14.038 - system_controller - INFO - AIPerf System is PROFILING
+2026-03-31 17:21:14.044 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-03-31 17:21:14.046 - PhaseRunner - NOTICE - Phase profiling started | target: 10 requests
+2026-03-31 17:21:14.051 - records_manager - INFO - Credit phase start: profiling
+2026-03-31 17:23:27.040 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 28.21ms
+2026-03-31 17:24:20.569 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.05ms
+2026-03-31 17:25:12.069 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.49ms
+2026-03-31 17:25:21.373 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 33.77ms
+2026-03-31 17:25:40.138 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.81ms
+2026-03-31 17:28:29.150 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.20ms
+2026-03-31 17:28:33.398 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.91ms
+2026-03-31 17:28:45.904 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 19.79ms
+2026-03-31 17:29:35.178 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.72ms
+2026-03-31 17:30:02.949 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 17.74ms
+2026-03-31 17:30:03.511 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 70.77ms
+2026-03-31 17:30:03.965 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 24.48ms
+2026-03-31 17:30:22.107 - PhaseRunner - NOTICE - Phase profiling sending complete | sent=10, completed=9, in_flight=1 | sessions: sent=10, completed=9
+2026-03-31 17:30:22.116 - records_manager - INFO - Sent 10 requests. Waiting for all to complete...
+2026-03-31 17:30:22.235 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 21.60ms
+2026-03-31 17:30:22.499 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.78ms
+2026-03-31 17:30:24.780 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.52ms
+2026-03-31 17:30:25.046 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.29ms
+2026-03-31 17:30:25.311 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.05ms
+2026-03-31 17:30:26.343 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.02ms
+2026-03-31 17:30:26.609 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.88ms
+2026-03-31 17:30:26.872 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.42ms
+2026-03-31 17:30:27.139 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.77ms
+2026-03-31 17:30:27.406 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.54ms
+2026-03-31 17:30:27.673 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.53ms
+2026-03-31 17:30:28.203 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.10ms
+2026-03-31 17:30:28.721 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.84ms
+2026-03-31 17:30:28.988 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.58ms
+2026-03-31 17:30:29.768 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.59ms
+2026-03-31 17:30:30.033 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.02ms
+2026-03-31 17:30:30.297 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.69ms
+2026-03-31 17:30:30.561 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.81ms
+2026-03-31 17:30:32.090 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.90ms
+2026-03-31 17:30:32.359 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.34ms
+2026-03-31 17:30:33.894 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.60ms
+2026-03-31 17:30:34.159 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.67ms
+2026-03-31 17:30:34.424 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.56ms
+2026-03-31 17:30:34.691 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.32ms
+2026-03-31 17:30:34.959 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.56ms
+2026-03-31 17:30:35.222 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.10ms
+2026-03-31 17:30:35.488 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.79ms
+2026-03-31 17:30:35.753 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.02ms
+2026-03-31 17:30:36.521 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.13ms
+2026-03-31 17:30:36.787 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.28ms
+2026-03-31 17:30:37.054 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.58ms
+2026-03-31 17:30:37.320 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.71ms
+2026-03-31 17:30:37.588 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.47ms
+2026-03-31 17:30:37.854 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.07ms
+2026-03-31 17:30:38.381 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.25ms
+2026-03-31 17:30:38.647 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.15ms
+2026-03-31 17:30:38.914 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.47ms
+2026-03-31 17:30:39.177 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.72ms
+2026-03-31 17:30:39.444 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.83ms
+2026-03-31 17:30:39.710 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.12ms
+2026-03-31 17:30:39.978 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.09ms
+2026-03-31 17:30:40.245 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.11ms
+2026-03-31 17:30:40.512 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.11ms
+2026-03-31 17:30:40.777 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.39ms
+2026-03-31 17:30:41.045 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.28ms
+2026-03-31 17:30:41.573 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 16.21ms
+2026-03-31 17:30:41.839 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.52ms
+2026-03-31 17:30:42.106 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.69ms
+2026-03-31 17:30:42.621 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.11ms
+2026-03-31 17:30:42.888 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.13ms
+2026-03-31 17:30:43.155 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.64ms
+2026-03-31 17:30:43.421 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.76ms
+2026-03-31 17:30:44.201 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.76ms
+2026-03-31 17:30:44.469 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.32ms
+2026-03-31 17:30:44.736 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.07ms
+2026-03-31 17:30:45.002 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.19ms
+2026-03-31 17:30:45.270 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.19ms
+2026-03-31 17:30:45.534 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.29ms
+2026-03-31 17:30:45.800 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.40ms
+2026-03-31 17:30:46.066 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.18ms
+2026-03-31 17:30:46.330 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.96ms
+2026-03-31 17:30:46.594 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.05ms
+2026-03-31 17:30:46.859 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.01ms
+2026-03-31 17:30:47.125 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.14ms
+2026-03-31 17:30:47.392 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.21ms
+2026-03-31 17:30:47.657 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.83ms
+2026-03-31 17:30:47.924 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.03ms
+2026-03-31 17:30:48.186 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.09ms
+2026-03-31 17:30:48.452 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.79ms
+2026-03-31 17:30:48.717 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.25ms
+2026-03-31 17:30:48.981 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.58ms
+2026-03-31 17:30:49.248 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.81ms
+2026-03-31 17:30:49.511 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.93ms
+2026-03-31 17:30:49.774 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.69ms
+2026-03-31 17:30:50.039 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.94ms
+2026-03-31 17:30:50.307 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.05ms
+2026-03-31 17:30:50.570 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.44ms
+2026-03-31 17:30:53.614 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.40ms
+2026-03-31 17:30:53.880 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.58ms
+2026-03-31 17:30:54.147 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.94ms
+2026-03-31 17:30:56.672 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.50ms
+2026-03-31 17:30:56.937 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.92ms
+2026-03-31 17:30:57.202 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.41ms
+2026-03-31 17:30:57.720 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.35ms
+2026-03-31 17:30:57.984 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.28ms
+2026-03-31 17:30:58.751 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.56ms
+2026-03-31 17:30:59.014 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.66ms
+2026-03-31 17:30:59.280 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.23ms
+2026-03-31 17:30:59.546 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.57ms
+2026-03-31 17:30:59.812 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.89ms
+2026-03-31 17:31:00.079 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.28ms
+2026-03-31 17:31:00.343 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.85ms
+2026-03-31 17:31:00.609 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.24ms
+2026-03-31 17:31:00.876 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.28ms
+2026-03-31 17:31:01.144 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.87ms
+2026-03-31 17:31:01.411 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.42ms
+2026-03-31 17:31:01.677 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.40ms
+2026-03-31 17:31:02.947 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.49ms
+2026-03-31 17:31:03.211 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.19ms
+2026-03-31 17:31:03.474 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.04ms
+2026-03-31 17:31:03.739 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.14ms
+2026-03-31 17:31:04.006 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.98ms
+2026-03-31 17:31:04.271 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.87ms
+2026-03-31 17:31:04.537 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 11.90ms
+2026-03-31 17:31:04.803 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.96ms
+2026-03-31 17:31:05.837 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.97ms
+2026-03-31 17:31:06.102 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.50ms
+2026-03-31 17:31:06.369 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.31ms
+2026-03-31 17:31:07.390 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.22ms
+2026-03-31 17:31:07.655 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.66ms
+2026-03-31 17:31:07.921 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.66ms
+2026-03-31 17:31:08.187 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.29ms
+2026-03-31 17:31:09.202 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.64ms
+2026-03-31 17:31:09.467 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.46ms
+2026-03-31 17:31:09.731 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 10.51ms
+2026-03-31 17:31:09.997 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.59ms
+2026-03-31 17:31:10.767 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.90ms
+2026-03-31 17:31:11.033 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 12.98ms
+2026-03-31 17:31:11.298 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.43ms
+2026-03-31 17:31:11.301 - PhaseRunner - NOTICE - Phase profiling complete | completed=10, cancelled=0, errors=0 | sessions: completed=10, cancelled=0 | elapsed=597.26s
+2026-03-31 17:31:11.307 - PhaseOrchestrator_e652129f - NOTICE - All credits completed
+2026-03-31 17:31:11.313 - system_controller - INFO - Received credits complete from 'timing_manager'
+2026-03-31 17:31:11.309 - records_manager - INFO - Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, start_ns=1774977674046296700, sent_end_ns=1774978222106014500, requests_end_ns=1774978271301567800, total_expected_requests=10, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=10, final_requests_cancelled=0, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=False, grace_period_timeout_triggered=False, was_cancelled=False, records_end_ns=None, success_records=9, error_records=0)
+2026-03-31 17:31:11.323 - records_manager - NOTICE - All requests have completed, please wait for the results to be processed (currently 9 of 10 records processed)...
+2026-03-31 17:31:11.329 - records_manager - INFO - All credits complete, please wait for the results to be processed...
+2026-03-31 17:31:11.333 - records_manager - INFO - Processed 10 valid requests and 0 errors (10 total).
+2026-03-31 17:31:11.334 - records_manager - INFO - Received all records, processing now...
+2026-03-31 17:31:11.342 - records_manager - INFO - Waiting 2.0s for server metrics flush period...
+2026-03-31 17:31:12.570 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 14.73ms
+2026-03-31 17:31:12.837 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 15.27ms
+2026-03-31 17:31:13.322 - records_manager - INFO - Processing records results...
+2026-03-31 17:31:13.354 - EventLoopMonitor - WARNING - Event loop for timing_manager is taking too long to run. Overhead: 13.54ms
+2026-03-31 17:31:13.410 - system_controller - INFO - All results received, initiating shutdown
+2026-03-31 17:31:13.423 - records_manager - INFO - _finalize_and_process_results completed
+2026-03-31 17:31:14.059 - ExporterManager - INFO - Exporting all records
+2026-03-31 17:31:14.516 - ExporterManager - INFO - Exporting console data

@@ -39,7 +39,7 @@ class StudyCard:
     """Résultat complet du pipeline — ce que l'API retourne au frontend."""
     knowledge:    KnowledgeStructure
     quiz:         list[QuizQuestion]    = field(default_factory=list)
-    source_image: str                   = ""
+    source_images: list[str]            = field(default_factory=list)
     elapsed_sec:  float                 = 0.0
     from_cache:   bool                  = False
     created_at:   str                   = field(default_factory=lambda: datetime.now().isoformat())
@@ -56,11 +56,10 @@ class StudyCard:
     def to_dict(self) -> dict:
         """Sérialisation complète pour MongoDB ou réponse JSON, convert object to json"""
         return {
-            "title":       self.title,
-            "note_type":   self.note_type,
             "created_at":  self.created_at,
             "elapsed_sec": self.elapsed_sec,
             "from_cache":  self.from_cache,
+            "source_images": self.source_images,
             "knowledge": {
                 "summary":      self.knowledge.summary,
                 "key_concepts": self.knowledge.key_concepts,

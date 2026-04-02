@@ -6,7 +6,7 @@ import os
 
 # ── Ollama ────────────────────────────────────────────────────────────────
 OLLAMA_URL      = os.getenv("OLLAMA_URL",   "http://localhost:11434")
-OCR_MODEL       = os.getenv("OCR_MODEL",    "glm-ocr:latest")
+OCR_MODEL       = os.getenv("OCR_MODEL",    "qwen2.5vl:3b")
 LLM_MODEL       = os.getenv("LLM_MODEL",    "gemma:2b")
 
 # ── Timeouts ─────────────────────────────────────────────────────────────

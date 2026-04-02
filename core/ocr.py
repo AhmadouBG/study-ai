@@ -1,15 +1,8 @@
-# core/ocr.py
-# Étape 2 — Extraction multimodale avec Qwen2.5-VL
-
 from dataclasses import dataclass
-from typing import Optional
-
+from typing import Union, List, Optional
 from config.config import OCR_MODEL
 import shared.ollama_client as ollama
-from core.prompts import ocr_prompts
-
-PROMPT = ocr_prompts 
-
+from core.prompts import get_ocr_prompt
 
 @dataclass
 class OCRResult:
@@ -18,18 +11,16 @@ class OCRResult:
     has_formulas: bool
     has_schemas:  bool
 
-
-from typing import Union, List, Optional
-
 def extract(image_source: Union[str, List[str]], custom_prompt: Optional[str] = None) -> OCRResult:
     """Sync — pour CLI et tests. Supporte une ou plusieurs images."""
     images = [image_source] if isinstance(image_source, str) else image_source
+    prompt = custom_prompt or get_ocr_prompt(images)
     
     final_texts = []
     for i, img_b64 in enumerate(images, 1):
         text = ollama.generate(
             model       = OCR_MODEL,
-            prompt      = custom_prompt or PROMPT,
+            prompt      = prompt,
             image_b64   = img_b64,
             temperature = 0.3,
             max_tokens  = 2048,
@@ -46,12 +37,13 @@ def extract(image_source: Union[str, List[str]], custom_prompt: Optional[str] = 
 async def extract_async(image_source: Union[str, List[str]], custom_prompt: Optional[str] = None) -> OCRResult:
     """Async — pour FastAPI. Supporte une ou plusieurs images."""
     images = [image_source] if isinstance(image_source, str) else image_source
+    prompt = custom_prompt or get_ocr_prompt(images)
     
     final_texts = []
     for i, img_b64 in enumerate(images, 1):
         text = await ollama.generate_async(
             model       = OCR_MODEL,
-            prompt      = custom_prompt or PROMPT,
+            prompt      = prompt,
             image_b64   = img_b64,
             temperature = 0.1,
             max_tokens  = 2048,

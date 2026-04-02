@@ -8,38 +8,15 @@ from config.config import LLM_MODEL
 from shared.models import KnowledgeStructure
 import shared.ollama_client as ollama
 
-NOTE_TYPES = {
-    "science":  "Sciences (biology, physics, chemistry) — formulas, diagrams, laws",
-    "math":     "Mathematics — theorems, proofs, equations",
-    "history":  "History / Geography — dates, events, people, places",
-    "language": "Languages / Literature — vocabulary, grammar, texts",
-    "law":      "Law / Economics — legal definitions, articles, cases",
-    "generic":  "General course — variable structure",
-}
-
-from prompts.prompt_manager import PromptManager
+from core.prompts import get_structuring_prompt
 
 # ---------------------------------------------------------------------------
 # Sync
 # ---------------------------------------------------------------------------
 
-def detect_type(text: str) -> str:
-    prompt = PromptManager.get_prompt("detect_note_type", text=text[:1500])
-    result = ollama.generate(
-        model=LLM_MODEL,
-        prompt=prompt,
-        temperature=0.0,
-        max_tokens=5,
-    ).strip().lower().split()[0]
-    return result if result in NOTE_TYPES else "generic"
-
-
 def structure(text: str, note_type: Optional[str] = None) -> KnowledgeStructure:
-    if not note_type:
-        note_type = detect_type(text)
-    
-    note_type_desc = NOTE_TYPES.get(note_type, "generic")
-    prompt = PromptManager.get_prompt("structuring_notes", note_type_desc=note_type_desc, text=text)
+    # On ignore note_type s'il est combiné, sauf si l'utilisateur veut forcer
+    prompt = get_structuring_prompt(text)
     
     data = _parse(ollama.generate(
         model       = LLM_MODEL,
@@ -47,30 +24,18 @@ def structure(text: str, note_type: Optional[str] = None) -> KnowledgeStructure:
         temperature = 0.2,
         max_tokens  = 2048,
     ))
-    return _to_model(data, note_type)
+    
+    # Si l'utilisateur a forcé un type, on le garde, sinon on prend celui détecté par le LLM
+    final_type = note_type or data.get("note_type", "generic")
+    return _to_model(data, final_type)
 
 
 # ---------------------------------------------------------------------------
 # Async
 # ---------------------------------------------------------------------------
 
-async def detect_type_async(text: str) -> str:
-    prompt = PromptManager.get_prompt("detect_note_type", text=text[:1500])
-    result = (await ollama.generate_async(
-        model=LLM_MODEL,
-        prompt=prompt,
-        temperature=0.2,
-        max_tokens=1024,
-    )).strip().lower().split()[0]
-    return result if result in NOTE_TYPES else "generic"
-
-
 async def structure_async(text: str, note_type: Optional[str] = None) -> KnowledgeStructure:
-    if not note_type:
-        note_type = await detect_type_async(text)
-    
-    note_type_desc = NOTE_TYPES.get(note_type, "generic")
-    prompt = PromptManager.get_prompt("structuring_notes", note_type_desc=note_type_desc, text=text)
+    prompt = get_structuring_prompt(text)
 
     data = _parse(await ollama.generate_async(
         model       = LLM_MODEL,
@@ -78,7 +43,9 @@ async def structure_async(text: str, note_type: Optional[str] = None) -> Knowled
         temperature = 0.2,
         max_tokens  = 2048,
     ))
-    return _to_model(data, note_type)
+    
+    final_type = note_type or data.get("note_type", "generic")
+    return _to_model(data, final_type)
 
 
 # ---------------------------------------------------------------------------

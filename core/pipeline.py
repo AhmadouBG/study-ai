@@ -106,11 +106,8 @@ async def run_async(
     else:
         clean_result = cleaning.clean(ocr_result.text)
 
-    progress("detecting", 38, "Détection du type…")
-    detected = note_type or await structuring.detect_type_async(clean_result.text)
-
-    progress("structuring", 48, f"Structuration [{detected}]…")
-    knowledge = await structuring.structure_async(clean_result.text, detected)
+    progress("structuring", 48, "Structuration et détection du type…")
+    knowledge = await structuring.structure_async(clean_result.text, note_type)
 
     # ── Quiz ─────────────────────────────────────────────────────────
     progress("generating", 65, "Génération du quiz…")

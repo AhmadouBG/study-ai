@@ -56,6 +56,8 @@ class StudyCard:
     def to_dict(self) -> dict:
         """Sérialisation complète pour MongoDB ou réponse JSON, convert object to json"""
         return {
+            "title":       self.title,
+            "note_type":   self.note_type,
             "created_at":  self.created_at,
             "elapsed_sec": self.elapsed_sec,
             "from_cache":  self.from_cache,

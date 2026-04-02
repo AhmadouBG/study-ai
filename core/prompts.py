@@ -9,5 +9,9 @@ if ROOT_DIR not in sys.path:
 
 from prompts.prompt_manager import PromptManager
 
-ocr_prompts = PromptManager.get_prompt("extract_text_from_image")
+def get_ocr_prompt(images: list) -> str:
+    return PromptManager.get_prompt("extract_text_from_image", images=images)
+
+def get_structuring_prompt(text: str) -> str:
+    return PromptManager.get_prompt("structuring_combined", text=text)
 

@@ -7,9 +7,10 @@ import cv2
 import numpy as np
 from PIL import Image, ImageEnhance
 
+import fitz  # PyMuPDF
 from config.config import MAX_IMAGE_PX
 
-SUPPORTED = {".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".webp"}
+SUPPORTED = {".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".webp", ".pdf"}
 
 
 @dataclass
@@ -24,52 +25,97 @@ class ProcessedImage:
 from typing import Union, List
 
 def from_path(image_source: Union[str, List[str]], enhance: bool = True) -> Union[ProcessedImage, List[ProcessedImage]]:
-    """Charge une ou plusieurs images depuis le disque, les prépare et retourne le(s) base64."""
+    """Charge une ou plusieurs images (ou PDF) depuis le disque, les prépare et retourne le(s) base64."""
     paths = [image_source] if isinstance(image_source, str) else image_source
     
     results = []
     for image_path in paths:
         path = Path(image_path)
         if not path.exists():
-            raise FileNotFoundError(f"Image introuvable : {path.resolve()}")
-        if path.suffix.lower() not in SUPPORTED:
-            raise ValueError(f"Format non supporté : '{path.suffix}'")
+            raise FileNotFoundError(f"Fichier introuvable : {path.resolve()}")
+        
+        ext = path.suffix.lower()
+        if ext not in SUPPORTED:
+            raise ValueError(f"Format non supporté : '{ext}'")
 
-        with Image.open(path) as img:
-            original_size = img.size
-            img = _prepare(img, enhance)
-            b64 = _encode(img)
-            
-            results.append(ProcessedImage(
-                base64_data   = b64,
-                original_path = str(path.resolve()),
-                original_size = original_size,
-                final_size    = img.size,
-                was_resized   = max(original_size) > MAX_IMAGE_PX,
-            ))
+        if ext == ".pdf":
+            # Cas PDF : on extrait les pages comme des images
+            pil_images = _from_pdf(path)
+            # Si le PDF est le seul input, et qu'il a plusieurs pages, on retourne la liste complète
+            for i, pil_img in enumerate(pil_images):
+                original_size = pil_img.size
+                prepared_img = _prepare(pil_img, enhance)
+                b64 = _encode(prepared_img)
+                
+                results.append(ProcessedImage(
+                    base64_data   = b64,
+                    original_path = f"{path.resolve()} [Page {i+1}]",
+                    original_size = original_size,
+                    final_size    = prepared_img.size,
+                    was_resized   = max(original_size) > MAX_IMAGE_PX,
+                ))
+        else:
+            # Cas image classique
+            try:
+                with Image.open(path) as img:
+                    original_size = img.size
+                    prepared_img = _prepare(img, enhance)
+                    b64 = _encode(prepared_img)
+                    
+                    results.append(ProcessedImage(
+                        base64_data   = b64,
+                        original_path = str(path.resolve()),
+                        original_size = original_size,
+                        final_size    = prepared_img.size,
+                        was_resized   = max(original_size) > MAX_IMAGE_PX,
+                    ))
+            except Exception as e:
+                raise ValueError(f"Erreur lors de l'ouverture de l'image {path}: {e}")
 
+    # Si on a plusieurs images (soit par une liste d'input, soit via un PDF multi-pages)
+    if len(results) > 1:
+        return results
+    # Sinon on retourne l'objet unique si l'input était unique
     return results[0] if isinstance(image_source, str) else results
 
 
-def from_bytes(image_data: Union[bytes, List[bytes]], enhance: bool = True) -> Union[ProcessedImage, List[ProcessedImage]]:
-    """Charge une ou plusieurs images depuis des bytes (upload HTTP)."""
+def from_bytes(image_data: Union[bytes, List[bytes]], filename: str = "<upload>", enhance: bool = True) -> Union[ProcessedImage, List[ProcessedImage]]:
+    """Charge une ou plusieurs images depuis des bytes (upload HTTP). Supporte aussi le PDF."""
     data_list = [image_data] if isinstance(image_data, bytes) else image_data
     
     results = []
     for image_bytes in data_list:
-        with Image.open(io.BytesIO(image_bytes)) as img:
-            original_size = img.size
-            img = _prepare(img, enhance)
-            b64 = _encode(img)
+        # Détection PDF par le header %PDF
+        if image_bytes.startswith(b"%PDF"):
+            pil_images = _from_pdf_bytes(image_bytes)
+            for i, pil_img in enumerate(pil_images):
+                original_size = pil_img.size
+                prepared_img = _prepare(pil_img, enhance)
+                b64 = _encode(prepared_img)
+                
+                results.append(ProcessedImage(
+                    base64_data   = b64,
+                    original_path = f"{filename} [Page {i+1}]",
+                    original_size = original_size,
+                    final_size    = prepared_img.size,
+                    was_resized   = max(original_size) > MAX_IMAGE_PX,
+                ))
+        else:
+            with Image.open(io.BytesIO(image_bytes)) as img:
+                original_size = img.size
+                prepared_img = _prepare(img, enhance)
+                b64 = _encode(prepared_img)
 
-            results.append(ProcessedImage(
-                base64_data   = b64,
-                original_path = "<upload>",
-                original_size = original_size,
-                final_size    = img.size,
-                was_resized   = max(original_size) > MAX_IMAGE_PX,
-            ))
+                results.append(ProcessedImage(
+                    base64_data   = b64,
+                    original_path = filename,
+                    original_size = original_size,
+                    final_size    = prepared_img.size,
+                    was_resized   = max(original_size) > MAX_IMAGE_PX,
+                ))
 
+    if len(results) > 1:
+        return results
     return results[0] if isinstance(image_data, bytes) else results
 
 
@@ -176,7 +222,30 @@ def _crop_to_text(img: np.ndarray) -> np.ndarray:
     return img
 
 
+def _from_pdf(path: Path, max_pages: int = 2) -> List[Image.Image]:
+    """Charge les premières pages d'un PDF."""
+    doc = fitz.open(path)
+    return _convert_pdf_to_images(doc, max_pages)
+
+
+def _from_pdf_bytes(data: bytes, max_pages: int = 2) -> List[Image.Image]:
+    """Charge les premières pages d'un PDF depuis des bytes."""
+    doc = fitz.open(stream=data, filetype="pdf")
+    return _convert_pdf_to_images(doc, max_pages)
+
+
+def _convert_pdf_to_images(doc, max_pages: int) -> List[Image.Image]:
+    images = []
+    for i in range(min(max_pages, len(doc))):
+        page = doc.load_page(i)
+        pix = page.get_pixmap(matrix=fitz.Matrix(2, 2))  # Zoom 2x
+        img_data = pix.tobytes("png")
+        images.append(Image.open(io.BytesIO(img_data)))
+    doc.close()
+    return images
+
+
 def _encode(img: Image.Image) -> str:
     buf = io.BytesIO()
     img.save(buf, format="JPEG", quality=92)
-    return base64.b64encode(buf.getvalue()).decode("utf-8")
+    return base64.b64encode(buf.getvalue()).decode("utf-8")

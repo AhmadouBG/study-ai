@@ -22,7 +22,9 @@ def structure(text: str, note_type: Optional[str] = None) -> KnowledgeStructure:
         model       = LLM_MODEL,
         prompt      = prompt,
         temperature = 0.2,
-        max_tokens  = 2048,
+        max_tokens  = 1024,
+        top_k=40,
+        top_p=0.8
     ))
     
     # Si l'utilisateur a forcé un type, on le garde, sinon on prend celui détecté par le LLM
@@ -41,7 +43,9 @@ async def structure_async(text: str, note_type: Optional[str] = None) -> Knowled
         model       = LLM_MODEL,
         prompt      = prompt,
         temperature = 0.2,
-        max_tokens  = 2048,
+        max_tokens  = 1024,
+        top_k=40,
+        top_p=0.8
     ))
     
     final_type = note_type or data.get("note_type", "generic")

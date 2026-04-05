@@ -22,8 +22,10 @@ def extract(image_source: Union[str, List[str]], custom_prompt: Optional[str] = 
             model       = OCR_MODEL,
             prompt      = prompt,
             image_b64   = img_b64,
-            temperature = 0.3,
-            max_tokens  = 2048,
+            temperature = 0.0,
+            max_tokens  = 1048,
+            top_k       = 5,
+            top_p       = 0.5
         )
         if len(images) > 1:
             final_texts.append(f"[IMAGE {i}]\n{text}")
@@ -45,8 +47,10 @@ async def extract_async(image_source: Union[str, List[str]], custom_prompt: Opti
             model       = OCR_MODEL,
             prompt      = prompt,
             image_b64   = img_b64,
-            temperature = 0.1,
-            max_tokens  = 2048,
+            temperature = 0.0,
+            max_tokens  = 1024,
+            top_k       = 5,
+            top_p       = 0.5,
         )
         if len(images) > 1:
             final_texts.append(f"[IMAGE {i}]\n{text}")

@@ -24,8 +24,10 @@ def generate(
     image_b64:   Optional[str] = None,
     temperature: float         = 0.2,
     max_tokens:  int           = 1024,
+    top_k:       Optional[int] = 40,
+    top_p:       Optional[float] = 0.9,
 ) -> str:
-    payload = _build_payload(model, prompt, image_b64, temperature, max_tokens)
+    payload = _build_payload(model, prompt, image_b64, temperature, max_tokens, top_k, top_p)
     try:
         r = requests.post(
             f"{OLLAMA_URL}/api/generate",
@@ -94,8 +96,10 @@ async def generate_async(
     image_b64:   Optional[str] = None,
     temperature: float         = 0.2,
     max_tokens:  int           = 1024,
+    top_k:       Optional[int] = 40,
+    top_p:       Optional[float] = 0.9,
 ) -> str:
-    payload = _build_payload(model, prompt, image_b64, temperature, max_tokens)
+    payload = _build_payload(model, prompt, image_b64, temperature, max_tokens, top_k, top_p)
     async with httpx.AsyncClient(timeout=_async_timeout) as client:
         #👉 Non-blocking HTTP client
         try:
@@ -137,6 +141,8 @@ def _build_payload(
     image_b64: Optional[str],
     temperature: float,
     max_tokens: int,
+    top_k: Optional[int] = 40,
+    top_p: Optional[float] = 0.9,
 ) -> dict:
     payload: dict = {
         "model":      model,
@@ -146,6 +152,8 @@ def _build_payload(
         "options": {
             "temperature": temperature,
             "num_predict": max_tokens,
+            "top_k": top_k,
+            "top_p": top_p,
         },
     }
     if image_b64:

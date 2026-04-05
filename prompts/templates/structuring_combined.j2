@@ -1,11 +1,12 @@
 # MISSION
-You are an expert study assistant. Your task is to analyze the following student notes, determine their subject type, and structure them into a comprehensive knowledge base.
+You are an expert study assistant. Your task is to analyze the following student notes, determine their subject type,
+and structure them into a comprehensive knowledge base.
 
 # TEXT
 {{ text }}
 
 # TASK 1: DETECT SUBJECT TYPE
-Identify the subject category from these options: 
+Identify the subject category from these options:
 - science: biology, physics, chemistry — formulas, diagrams, laws
 - math: theorems, proofs, equations
 - history: dates, events, people, places
@@ -20,17 +21,18 @@ Extract and organize the content into the JSON format specified below.
 Reply with ONLY valid JSON, no markdown:
 
 {
-  "note_type": "science|math|history|language|law|generic",
-  "title": "precise course title",
-  "summary": "2-3 sentence summary",
-  "key_concepts": ["concept — brief inline definition"],
-  "definitions": {"term": "definition"},
-  "formulas": ["formula with variable meanings"],
-  "examples": ["concrete example from the notes"],
-  "connections": ["causal link between concepts"]
+"note_type": "science|math|history|language|law|generic",
+"title": "precise course title",
+"summary": "2-3 sentence summary",
+"key_concepts": ["concept — brief inline definition"],
+"definitions": {"term": "definition"},
+"formulas": ["formula with variable meanings"],
+"examples": ["concrete example from the notes"],
+"connections": ["causal link between concepts"]
 }
 
 # RULES
 - key_concepts: 3-5 items max
 - definitions: only terms explicitly defined in the notes
-- All values in the SAME language as the original notes
+- CRITICAL: All string values in the JSON (title, summary, concepts, etc.) MUST be in the EXACT SAME LANGUAGE as the
+original text (e.g., if the text is in French, respond in French). Keep the JSON keys in English.

@@ -47,7 +47,7 @@ def run(
     print(f"\n[2/5] 👁️  OCR ({OCR_MODEL})…")
     base64_list = [p.base64_data for p in processed_list]
     ocr_result = ocr.extract(base64_list)
-    _log(f"{ocr_result.text[:100]}... ({ocr_result.word_count} mots)")
+    _log(f"{ocr_result.text} ({ocr_result.word_count} mots)")
 
     print("\n[3/5] 🧹 Nettoyage…")
     clean_result = cleaning.clean(ocr_result.text)

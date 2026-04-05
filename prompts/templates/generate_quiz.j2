@@ -3,19 +3,19 @@ You are an expert educator creating a quiz for {{ note_type }} notes.
 
 # KNOWLEDGE BASE
 Title: {{ title }} | Summary: {{ summary }}
-Key concepts: 
+Key concepts:
 {{ key_concepts }}
 
-Definitions: 
+Definitions:
 {{ definitions }}
 
-Formulas: 
+Formulas:
 {{ formulas }}
 
-Examples: 
+Examples:
 {{ examples }}
 
-Connections: 
+Connections:
 {{ connections }}
 
 # TASK
@@ -31,19 +31,20 @@ Difficulty distribution:
 2. One correct answer, 3 plausible distractors.
 3. Vary correct answer position (A, B, C, or D).
 4. Explanation: why correct AND briefly why others are wrong.
-5. All text in the SAME language as the source notes.
+5. CRITICAL: All generated text (questions, choices, explanations) MUST be in the EXACT SAME LANGUAGE as the source
+Knowledge Base (e.g., if the notes are in French, the quiz MUST be in French). Keep JSON keys in English.
 
 # OUTPUT FORMAT
 Reply ONLY with valid JSON, no markdown:
 {
-  "questions": [
-    {
-      "question": "...",
-      "choices": ["...", "...", "...", "..."],
-      "correct_index": 0,
-      "explanation": "...",
-      "difficulty": "easy|medium|hard",
-      "category": "concept|definition|formula|application"
-    }
-  ]
+"questions": [
+{
+"question": "...",
+"choices": ["...", "...", "...", "..."],
+"correct_index": 0,
+"explanation": "...",
+"difficulty": "easy|medium|hard",
+"category": "concept|definition|formula|application"
+}
+]
 }
